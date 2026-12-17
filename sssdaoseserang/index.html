@@ -1,0 +1,824 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>sss导色色_城市色彩导视设计_品牌色彩解决方案</title>
+<meta name="description" content="sss导色色专注城市与品牌色彩导视设计，提供色彩规划、导视系统、空间配色与色彩管理咨询服务，让每一处空间都有清晰温暖的色彩语言。">
+<meta name="keywords" content="sss导色色,色彩导视,品牌色彩,空间配色,色彩规划">
+<meta name="author" content="sss导色色">
+<meta property="og:title" content="sss导色色_城市色彩导视设计_品牌色彩解决方案">
+<meta property="og:description" content="sss导色色专注城市与品牌色彩导视设计，提供色彩规划、导视系统、空间配色与色彩管理咨询服务。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2f5fd0;
+  --brand-deep:#1e3f95;
+  --accent:#f2891e;
+  --accent-soft:#fde7cf;
+  --ink:#1c2436;
+  --ink-2:#465270;
+  --line:#dfe4ef;
+  --bg:#f4f7fc;
+  --card:#ffffff;
+  --ok:#1f9d6b;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(28,36,54,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-deep);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline;}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;letter-spacing:.2px;}
+p{margin:0 0 1em;}
+ul{margin:0 0 1em;padding-left:1.2em;}
+.wrap{width:min(100% - 2.4rem,var(--maxw));margin-inline:auto;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99;border-radius:0 0 10px 0;}
+.skip:focus{left:0;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,247,252,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;gap:1rem;min-height:64px;}
+.logo{
+  font-weight:800;font-size:1.24rem;letter-spacing:1px;color:var(--brand-deep);
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo:hover{text-decoration:none;color:var(--brand);}
+.logo .dot{width:.66rem;height:.66rem;border-radius:50%;background:var(--accent);display:inline-block;box-shadow:0 0 0 4px var(--accent-soft);}
+.nav-links{display:flex;gap:.2rem;margin-left:auto;flex-wrap:wrap;}
+.nav-links a{
+  padding:.5rem .7rem;border-radius:999px;color:var(--ink-2);font-size:.94rem;
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:#e7edfb;color:var(--brand-deep);text-decoration:none;}
+.nav-cta{
+  background:var(--brand);color:#fff!important;padding:.5rem 1.1rem;border-radius:999px;font-size:.94rem;
+}
+.nav-cta:hover{background:var(--brand-deep);}
+.burger{
+  display:none;margin-left:auto;background:#fff;border:1px solid var(--line);border-radius:10px;
+  width:44px;height:40px;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:4px;
+}
+.burger span{display:block;width:20px;height:2px;background:var(--ink);border-radius:2px;transition:.2s;}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg);}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0;}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg);}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(900px 420px at 85% -10%,rgba(242,137,30,.22),transparent 60%),
+    linear-gradient(160deg,#f4f7fc 0%,#e8eefb 55%,#e3ebfa 100%);
+  padding:3.4rem 0 3rem;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.82rem;font-weight:700;letter-spacing:1.6px;
+  color:var(--brand-deep);background:#fff;border:1px solid var(--line);padding:.32rem .9rem;border-radius:999px;
+  text-transform:uppercase;
+}
+.hero h1{font-size:clamp(1.75rem,3.4vw,2.7rem);margin-top:1rem;color:var(--ink);}
+.hero h1 em{font-style:normal;color:var(--brand);}
+.hero p.lead{font-size:1.05rem;color:var(--ink-2);max-width:36em;}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem;}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:999px;font-weight:600;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(47,95,208,.28);}
+.btn-primary:hover{background:var(--brand-deep);text-decoration:none;transform:translateY(-2px);}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--brand-deep);}
+.btn-ghost:hover{border-color:var(--brand);text-decoration:none;transform:translateY(-2px);}
+.hero-figure{position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:1px solid #fff;}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+.hero-figure figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:1.4rem 1.2rem .9rem;
+  background:linear-gradient(transparent,rgba(17,25,45,.78));color:#fff;font-size:.85rem;
+}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2rem;}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.9rem 1rem;}
+.stat b{display:block;font-size:1.45rem;color:var(--brand-deep);}
+.stat span{font-size:.82rem;color:var(--ink-2);}
+
+/* sections */
+section{padding:3.2rem 0;}
+.section-head{max-width:46em;margin-bottom:1.8rem;}
+.section-head .kicker{font-size:.8rem;font-weight:700;letter-spacing:2px;color:var(--accent);}
+.section-head h2{font-size:clamp(1.4rem,2.4vw,2rem);color:var(--ink);margin-top:.35rem;}
+.section-head p{color:var(--ink-2);}
+.bg-white{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c9d6f2;}
+.card h3{font-size:1.08rem;color:var(--brand-deep);}
+.card p{font-size:.94rem;color:var(--ink-2);margin-bottom:.6rem;}
+.card .tag{display:inline-block;font-size:.76rem;font-weight:700;color:var(--brand);background:#e7edfb;border-radius:999px;padding:.12rem .65rem;margin-bottom:.7rem;}
+.icon-badge{
+  width:46px;height:46px;border-radius:12px;background:#e7edfb;color:var(--brand-deep);
+  display:flex;align-items:center;justify-content:center;font-weight:800;margin-bottom:.9rem;
+}
+.swatches{display:flex;gap:.5rem;margin-top:.9rem;}
+.swatches i{width:26px;height:26px;border-radius:8px;display:block;border:1px solid rgba(0,0,0,.06);}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.5rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.42rem 1rem;font-size:.88rem;cursor:pointer;transition:.18s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600;}
+.search-box{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.2rem;}
+.search-box input{
+  flex:1 1 240px;padding:.65rem 1rem;border-radius:999px;border:1px solid var(--line);
+  font-size:.94rem;font-family:inherit;background:#fff;color:var(--ink);
+}
+.search-box input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 4px #e7edfb;}
+.no-result{display:none;padding:1.2rem;text-align:center;color:var(--ink-2);background:#fff;border:1px dashed var(--line);border-radius:12px;}
+
+/* project cards */
+.project{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s;
+}
+.project:hover{transform:translateY(-5px);box-shadow:var(--shadow);}
+.project img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .4s;}
+.project:hover img{transform:scale(1.04);}
+.project .body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.4rem;flex:1;}
+.project h3{font-size:1.04rem;margin:0;}
+.project p{font-size:.92rem;color:var(--ink-2);margin:0;flex:1;}
+.meta-row{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:.8rem;flex-wrap:wrap;}
+.badge{font-size:.75rem;font-weight:700;color:var(--brand-deep);background:#eef3fd;border-radius:6px;padding:.16rem .55rem;}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.32rem .85rem;font-size:.85rem;
+  cursor:pointer;font-family:inherit;color:var(--ink-2);transition:.18s;display:inline-flex;align-items:center;gap:.35rem;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent);}
+.like-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#a5570d;font-weight:700;}
+
+/* process timeline */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:step;}
+.step{position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.2rem;}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  font-weight:800;font-size:1.5rem;color:#c6d3f0;display:block;margin-bottom:.4rem;
+}
+.step h3{font-size:1rem;color:var(--brand-deep);}
+.step p{font-size:.9rem;color:var(--ink-2);margin:0;}
+
+/* insights / faq */
+.article-list{display:grid;gap:1rem;}
+.article{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.1rem 1.2rem;
+  display:flex;gap:1.1rem;align-items:flex-start;
+}
+.article time{font-size:.8rem;color:var(--accent);font-weight:700;white-space:nowrap;}
+.article h3{font-size:1rem;margin:0 0 .3rem;}
+.article p{font-size:.9rem;color:var(--ink-2);margin:0;}
+
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.8rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 3rem 1rem 1.1rem;position:relative;
+  font-size:1rem;font-weight:600;color:var(--ink);cursor:pointer;font-family:inherit;
+}
+.faq-q::after{
+  content:"+";position:absolute;right:1.1rem;top:50%;transform:translateY(-50%);
+  font-size:1.3rem;color:var(--brand);font-weight:700;transition:transform .2s;
+}
+.faq-q[aria-expanded="true"]::after{content:"−";}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem;}
+.faq-a p{font-size:.93rem;color:var(--ink-2);padding-bottom:1rem;margin:0;}
+
+/* CTA */
+.cta-band{
+  background:linear-gradient(130deg,var(--brand-deep),var(--brand) 60%,#4d7ce6);
+  color:#fff;border-radius:22px;padding:2.6rem 2rem;display:grid;grid-template-columns:1.4fr 1fr;gap:1.8rem;align-items:center;
+}
+.cta-band h2{color:#fff;font-size:clamp(1.3rem,2.2vw,1.8rem);}
+.cta-band p{color:#dee7fb;font-size:.96rem;margin-bottom:0;}
+.cta-form{display:flex;gap:.6rem;flex-wrap:wrap;}
+.cta-form input{
+  flex:1 1 180px;padding:.7rem 1rem;border-radius:999px;border:0;font-size:.94rem;font-family:inherit;color:var(--ink);
+}
+.cta-form input:focus{outline:3px solid var(--accent);}
+.cta-form button{background:var(--accent);color:#2b1a06;font-weight:700;border:0;}
+.cta-form button:hover{background:#ffa341;color:#2b1a06;}
+.form-note{font-size:.8rem;color:#cfdcf9;margin-top:.5rem;min-height:1.2em;grid-column:1/-1;}
+
+/* footer */
+footer.site{background:#152036;color:#c7d2e8;padding:2.8rem 0 1.6rem;margin-top:2rem;}
+footer.site a{color:#cfdcf9;}
+footer.site a:hover{color:#fff;}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.6rem;}
+.foot-grid h3{color:#fff;font-size:.95rem;letter-spacing:1px;margin-bottom:.8rem;}
+.foot-grid ul{list-style:none;padding:0;margin:0;font-size:.9rem;}
+.foot-grid li{margin-bottom:.45rem;}
+.foot-brand .logo{color:#fff;}
+.foot-brand p{font-size:.9rem;color:#9fb0cf;margin-top:.8rem;max-width:26em;}
+.foot-bottom{
+  border-top:1px solid #2a3a5c;margin-top:2rem;padding-top:1.2rem;display:flex;flex-wrap:wrap;gap:.8rem;
+  justify-content:space-between;font-size:.82rem;color:#8fa2c4;
+}
+.socials{display:flex;gap:.6rem;flex-wrap:wrap;}
+.socials button{
+  background:#22304d;border:1px solid #2f4066;color:#cfdcf9;border-radius:999px;padding:.35rem .85rem;
+  font-size:.82rem;cursor:pointer;font-family:inherit;transition:.18s;
+}
+.socials button:hover{background:var(--brand);border-color:var(--brand);color:#fff;}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#152036;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.28s;z-index:200;box-shadow:0 12px 30px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* back top */
+.to-top{
+  position:fixed;right:20px;bottom:20px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(47,95,208,.4);opacity:0;visibility:hidden;transition:.25s;z-index:120;
+}
+.to-top.show{opacity:1;visibility:visible;}
+.to-top:hover{background:var(--brand-deep);}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-figure{order:-1;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .steps{grid-template-columns:repeat(2,1fr);}
+  .cta-band{grid-template-columns:1fr;}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  body{font-size:15.5px;}
+  .burger{display:flex;}
+  .nav-links{
+    display:none;position:absolute;top:64px;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;padding:.8rem 1.2rem 1.2rem;gap:.2rem;box-shadow:var(--shadow);
+  }
+  .nav-links.open{display:flex;}
+  .nav-links a{padding:.65rem .4rem;font-size:.98rem;}
+  .nav-cta{text-align:center;}
+  .hero{padding:2.2rem 0 2rem;}
+  .hero-stats{grid-template-columns:1fr 1fr;}
+  .grid-3,.grid-2,.steps{grid-template-columns:1fr;}
+  .article{flex-direction:column;gap:.4rem;}
+  section{padding:2.4rem 0;}
+  .cta-band{padding:1.8rem 1.3rem;}
+  .foot-grid{grid-template-columns:1fr;}
+  .project:hover,.card:hover{transform:none;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="sss导色色首页"><span class="dot" aria-hidden="true"></span>sss导色色</a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#services">色彩服务</a>
+      <a href="#cases">导视案例</a>
+      <a href="#process">服务流程</a>
+      <a href="#insights">色彩观察</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact" class="nav-cta">预约色彩咨询</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero" id="top" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">城市色彩 · 导视系统 · 品牌配色</span>
+        <h1 id="heroTitle">sss导色色，让<em>色彩</em>成为空间里最清楚的<em>导视</em></h1>
+        <p class="lead">sss导色色是一支专注色彩规划与导视设计的团队。我们从一座城市的气候、材质与人群习惯出发，为街区、园区、展馆与品牌建立可识别、可落地、可持续的色彩导视体系，让方向变得可读，让空间拥有表情。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#cases">查看导视案例</a>
+          <a class="btn btn-ghost" href="#services">了解色彩服务</a>
+        </div>
+        <div class="hero-stats" aria-label="团队数据">
+          <div class="stat"><b>126+</b><span>色彩与导视项目</span></div>
+          <div class="stat"><b>34</b><span>合作城市与园区</span></div>
+          <div class="stat"><b>9年</b><span>色彩研究方向积累</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=1000&q=70" alt="sss导色色城市街道色彩导视设计现场，蓝橙色导视牌与建筑立面形成清晰指引" width="1000" height="750" loading="eager">
+        <figcaption>sss导色色城市街区色彩导视实践：以蓝为主色、橙色为提示色，构建高辨识度的步行指引。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" aria-labelledby="servicesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">CORE SERVICES</span>
+        <h2 id="servicesTitle">sss导色色的四类色彩导视服务</h2>
+        <p>色彩不只是装饰，它是信息的载体。sss导色色把色彩规划与导视系统放在同一套逻辑里，先解决“看得懂”，再解决“记得住”。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">色</div>
+          <span class="tag">色彩规划</span>
+          <h3>城市与园区色彩总体规划</h3>
+          <p>基于地域气候、建筑材质、日照时数与人群动线，建立主色、辅助色、点缀色的三级色彩结构，输出可执行的色彩导则与色卡，避免导视牌与建筑“撞色失效”。</p>
+          <div class="swatches" aria-label="主色卡示例"><i style="background:#2f5fd0"></i><i style="background:#f2891e"></i><i style="background:#7fa6e8"></i><i style="background:#e6ecf8"></i></div>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">导</div>
+          <span class="tag">导视系统</span>
+          <h3>导向标识与信息层级设计</h3>
+          <p>从入口总览牌、楼层索引到方向箭头与安全提示，sss导色色用色彩区分功能层级：冷色指向通行、暖色提示服务、低饱和色承载背景信息，让一眼识别成为默认体验。</p>
+          <div class="swatches" aria-label="功能色卡示例"><i style="background:#1f9d6b"></i><i style="background:#f2891e"></i><i style="background:#465270"></i><i style="background:#dfe4ef"></i></div>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">牌</div>
+          <span class="tag">品牌配色</span>
+          <h3>品牌视觉与空间配色统一</h3>
+          <p>把品牌主色延展到门头、导视、灯光与陈列材质上，形成线上线下一体的色彩记忆点，同时校验印刷色、喷涂色与屏幕色的差异，减少落地偏差。</p>
+          <div class="swatches" aria-label="品牌色卡示例"><i style="background:#2f5fd0"></i><i style="background:#1e3f95"></i><i style="background:#fde7cf"></i><i style="background:#ffffff"></i></div>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">管</div>
+          <span class="tag">色彩管理</span>
+          <h3>年度色彩管理与复盘</h3>
+          <p>建立色彩档案，记录材料老化、褪色与补漆数据，按季度给出维护建议，让一套色彩导视系统在三年、五年后仍然保持统一可读的视觉秩序。</p>
+          <div class="swatches" aria-label="维护色卡示例"><i style="background:#7fa6e8"></i><i style="background:#9aa8c6"></i><i style="background:#f4f7fc"></i><i style="background:#1f9d6b"></i></div>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">研</div>
+          <span class="tag">研究支持</span>
+          <h3>色彩可读性与无障碍校验</h3>
+          <p>针对色弱人群、夜间照明与远距离识别场景，测试对比度与色相差异，调整导视牌配色，确保色彩导视在弱光与特殊视觉条件下依然清晰。</p>
+          <div class="swatches" aria-label="对比度色卡示例"><i style="background:#152036"></i><i style="background:#f2891e"></i><i style="background:#e7edfb"></i><i style="background:#2f5fd0"></i></div>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">教</div>
+          <span class="tag">培训与共创</span>
+          <h3>团队色彩工作坊</h3>
+          <p>为运营方与设计方开设色彩导视工作坊，讲解配色逻辑、材料选型与常见误区，帮助团队在日常维护中延续 ssS 色彩体系的判断标准。</p>
+          <div class="swatches" aria-label="工作坊色卡示例"><i style="background:#f2891e"></i><i style="background:#fde7cf"></i><i style="background:#2f5fd0"></i><i style="background:#dfe4ef"></i></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CASES -->
+  <section id="cases" class="bg-white" aria-labelledby="casesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">SELECTED WORKS</span>
+        <h2 id="casesTitle">sss导色色色彩导视项目档案</h2>
+        <p>下面的项目记录覆盖街区、园区、展馆与商业空间。你可以按类型筛选，也可以直接搜索项目关键词，查看我们在不同场景下如何组织色彩与导视。</p>
+      </div>
+
+      <div class="search-box">
+        <input id="caseSearch" type="search" placeholder="搜索项目名称、色彩或场景关键词" aria-label="搜索色彩导视项目">
+      </div>
+      <div class="filter-bar" role="group" aria-label="项目类型筛选">
+        <button class="chip active" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="街区" aria-pressed="false">街区</button>
+        <button class="chip" data-filter="园区" aria-pressed="false">园区</button>
+        <button class="chip" data-filter="展馆" aria-pressed="false">展馆</button>
+        <button class="chip" data-filter="商业" aria-pressed="false">商业</button>
+      </div>
+
+      <div class="grid-3" id="caseGrid">
+        <article class="project" data-type="街区" data-keys="蓝橙导视 滨水街区 步行指引">
+          <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=800&q=70" alt="sss导色色滨水街区色彩导视项目，蓝色导视牌与橙色地面指引" width="800" height="500" loading="lazy">
+          <div class="body">
+            <h3>蓝岸街区 · 滨水步行动线导视</h3>
+            <p>以江水蓝为主色、日落橙为提示色，把三公里滨水步道的方向信息压缩成四种色块，行人无需读字即可判断前行、转弯与休息点。</p>
+            <div class="meta-row">
+              <span class="badge">街区</span>
+              <button class="like-btn" data-count="46" aria-pressed="false">♡ 喜欢 <span class="num">46</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="project" data-type="园区" data-keys="科技园 分区色彩 楼栋索引">
+          <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=800&q=70" alt="sss导色色科技园区色彩导视项目，分区色块与楼栋索引牌" width="800" height="500" loading="lazy">
+          <div class="body">
+            <h3>云谷科技园 · 分区色彩索引</h3>
+            <p>用六个低饱和分区色替代复杂的楼栋编号，访客在园区入口拿到一张色卡，就能沿着同色导视一路走到目标楼栋。</p>
+            <div class="meta-row">
+              <span class="badge">园区</span>
+              <button class="like-btn" data-count="38" aria-pressed="false">♡ 喜欢 <span class="num">38</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="project" data-type="展馆" data-keys="美术馆 展厅导视 低饱和配色">
+          <img src="https://images.unsplash.com/photo-1554907984-15263bfd63bd?auto=format&fit=crop&w=800&q=70" alt="sss导色色美术馆展厅色彩导视项目，低饱和墙面与展厅编号牌" width="800" height="500" loading="lazy">
+          <div class="body">
+            <h3>白盒美术馆 · 展厅色彩序列</h3>
+            <p>展厅导视改用低饱和序列色，既避免抢走展品注意力，又让观众通过墙面顶端的一条色带知道自己身处第几展厅。</p>
+            <div class="meta-row">
+              <span class="badge">展馆</span>
+              <button class="like-btn" data-count="57" aria-pressed="false">♡ 喜欢 <span class="num">57</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="project" data-type="商业" data-keys="商业空间 楼层导视 品牌配色">
+          <img src="https://images.unsplash.com/photo-1519567241046-7f570eee3ce6?auto=format&fit=crop&w=800&q=70" alt="sss导色色商业空间色彩导视项目，楼层索引与品牌主色导视牌" width="800" height="500" loading="lazy">
+          <div class="body">
+            <h3>拾光里 · 商业楼层色彩导视</h3>
+            <p>把品牌主色拆成楼层专属色阶，电梯厅、扶梯口与卫生间指引使用同一色系，顾客在移动中自然形成方位感。</p>
+            <div class="meta-row">
+              <span class="badge">商业</span>
+              <button class="like-btn" data-count="41" aria-pressed="false">♡ 喜欢 <span class="num">41</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="project" data-type="街区" data-keys="老城更新 暖色导视 历史街区">
+          <img src="https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?auto=format&fit=crop&w=800&q=70" alt="sss导色色老城历史街区色彩导视项目，暖橙色导视与青灰砖墙" width="800" height="500" loading="lazy">
+          <div class="body">
+            <h3>青石巷 · 历史街区暖色导视</h3>
+            <p>从老砖墙的砖红色里提取导视主色，与青灰墙面形成温和对比，在不破坏街区风貌的前提下补齐夜间指引。</p>
+            <div class="meta-row">
+              <span class="badge">街区</span>
+              <button class="like-btn" data-count="33" aria-pressed="false">♡ 喜欢 <span class="num">33</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="project" data-type="园区" data-keys="产业园 导视改造 夜间识别">
+          <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=800&q=70" alt="sss导色色产业园色彩导视改造项目，夜间发光导视与深蓝底色" width="800" height="500" loading="lazy">
+          <div class="body">
+            <h3>智造园 · 导视系统改造</h3>
+            <p>针对夜间识别困难，重新设计深蓝底与橙色反光条的搭配，在不增加灯具数量的情况下显著提升远距离可读性。</p>
+            <div class="meta-row">
+              <span class="badge">园区</span>
+              <button class="like-btn" data-count="29" aria-pressed="false">♡ 喜欢 <span class="num">29</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有找到匹配的项目，换一个关键词或选择“全部”试试。</p>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section id="process" aria-labelledby="processTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">HOW WE WORK</span>
+        <h2 id="processTitle">sss导色色的色彩导视工作方法</h2>
+        <p>色彩导视最怕“图上好看、落地走样”。我们用四个阶段把色彩判断、导视逻辑与施工现实逐步对齐，每一步都有可确认的交付物。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>现场色彩勘察</h3>
+          <p>记录建筑材质、日照方向、夜间照度与既有颜色，采样周边竞争环境，形成色彩现状底图。</p>
+        </div>
+        <div class="step">
+          <h3>色彩策略与导视架构</h3>
+          <p>确定主色、功能色与背景色比例，梳理信息层级与动线节点，明确哪些信息用颜色、哪些用文字。</p>
+        </div>
+        <div class="step">
+          <h3>打样与可读性测试</h3>
+          <p>按真实尺寸制作色板与导视样牌，在不同光线下测试对比度与色弱识别效果，反馈修正配色。</p>
+        </div>
+        <div class="step">
+          <h3>落地督导与色彩档案</h3>
+          <p>跟进喷涂、印刷与安装，交付色彩导则与色号档案，为后续维护与新增点位提供统一依据。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INSIGHTS -->
+  <section id="insights" class="bg-white" aria-labelledby="insightsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">COLOR NOTES</span>
+        <h2 id="insightsTitle">色彩观察：我们最近在思考什么</h2>
+        <p>导视不只是把字放大，色彩也不只是好看。这里记录 ssS 团队在项目现场、材料测试与城市观察中的小结论，供同样关心空间可读性的人参考。</p>
+      </div>
+      <div class="article-list">
+        <article class="article">
+          <time datetime="2026-11-18">2026-11-18</time>
+          <div>
+            <h3>为什么导视牌的主色不能直接照搬品牌主色</h3>
+            <p>品牌主色往往为屏幕和印刷品调校，放大到户外材料后饱和度会显著上升。sss导色色在项目中通常会将品牌主色降低 10% 至 15% 的明度，再叠加中性底色，避免大面积色块在阳光下产生视觉疲劳，同时保留品牌识别度。</p>
+          </div>
+        </article>
+        <article class="article">
+          <time datetime="2026-10-29">2026-10-29</time>
+          <div>
+            <h3>三种色相就能撑起一套园区导视</h3>
+            <p>色彩越多，记忆成本越高。实践中我们发现，一个园区导视系统控制在三个功能色相内，配合明度差异，就能覆盖通行、服务与安全三类信息。sss导色色会在设计初期做一次“色相预算”，把有限的颜色分配给最需要被记住的信息。</p>
+          </div>
+        </article>
+        <article class="article">
+          <time datetime="2026-09-12">2026-09-12</time>
+          <div>
+            <h3>夜间导视：颜色之外，还要考虑反光与照度</h3>
+            <p>同一种橙色在白天和夜间的识别距离可能相差一倍。sss导色色在夜间导视项目中会同步测试材料反光系数，调整导视牌底色的深浅关系，让色彩在弱光下仍然保持层次，而不是被灯光冲成一片亮色。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">关于色彩导视的常见问题</h2>
+        <p>如果你正准备为街区、园区或品牌做一套色彩导视，下面这些问题也许正是你想问的。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">sss导色色的色彩导视项目一般需要多长时间？</button>
+          <div class="faq-a"><p>单一楼栋或小型园区的导视项目通常需要 4 至 6 周，包含现场勘察、配色方案、打样与交付；街区级或大面积园区项目会延长至 8 至 12 周，主要时间花在材料测试与多方确认上。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">已有导视牌，可以只做色彩改造吗？</button>
+          <div class="faq-a"><p>可以。sss导色色提供存量导视的色彩评估与改色方案，在保留原有结构与安装点位的前提下，通过换色、加贴色带和调整信息层级来提升可读性，成本通常低于整套更换。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">色彩导视如何照顾色弱人群？</button>
+          <div class="faq-a"><p>我们会同时使用明度差和图形辅助，而不是只依赖红绿色相区分。关键信息会搭配箭头、编号与文字，并通过对比度测试确保在常见色觉条件下仍然可读。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">异地项目可以合作吗？</button>
+          <div class="faq-a"><p>可以。sss导色色采用现场勘察加远程协作的方式推进异地项目，关键节点会安排实地打样确认，日常沟通通过线上评审完成，目前合作项目已覆盖多个城市与园区。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="contact" aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="ctaTitle">把你的空间色彩问题交给 sss导色色</h2>
+          <p>留下联系方式，我们会在一至两个工作日内回复，先聊聊你的动线、材质与想传达的气质，再判断适合哪一种色彩导视方案。</p>
+        </div>
+        <form class="cta-form" id="ctaForm" novalidate>
+          <label for="ctaEmail" class="skip">邮箱或电话</label>
+          <input id="ctaEmail" type="text" name="contact" placeholder="邮箱或电话" autocomplete="email">
+          <button class="btn" type="submit">预约咨询</button>
+          <p class="form-note" id="formNote" role="status"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>sss导色色</a>
+        <p>sss导色色专注城市色彩规划与导视系统设计，用清晰的色彩语言连接空间、信息与人。让每一次寻找方向，都变成一次舒适的体验。</p>
+      </div>
+      <div>
+        <h3>色彩服务</h3>
+        <ul>
+          <li><a href="#services">城市色彩规划</a></li>
+          <li><a href="#services">导视系统设计</a></li>
+          <li><a href="#services">品牌空间配色</a></li>
+          <li><a href="#services">色彩管理维护</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容导航</h3>
+        <ul>
+          <li><a href="#cases">导视项目档案</a></li>
+          <li><a href="#process">工作方法</a></li>
+          <li><a href="#insights">色彩观察</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与关注</h3>
+        <ul>
+          <li><a href="#contact">预约色彩咨询</a></li>
+          <li><a href="mailto:hello@sssdaose.example">hello@sssdaose.example</a></li>
+          <li>工作日 09:30 - 18:00</li>
+          <li>城市色彩 · 导视 · 品牌</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 sss导色色 色彩导视工作室 · 保留所有权利</span>
+      <div class="socials">
+        <button type="button" data-toast="已复制页面链接，可分享给同事">复制链接</button>
+        <button type="button" data-toast="感谢分享，sss导色色期待与你交流色彩导视">分享页面</button>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "name": "sss导色色",
+      "description": "sss导色色专注城市色彩规划与导视系统设计，提供品牌空间配色、色彩管理及可读性校验服务。",
+      "email": "hello@sssdaose.example",
+      "foundingDate": "2017",
+      "areaServed": "中国",
+      "knowsAbout": ["色彩导视", "城市色彩规划", "导视系统设计", "品牌配色"]
+    },
+    {
+      "@type": "WebSite",
+      "name": "sss导色色",
+      "url": "https://www.sssdaose.example/",
+      "description": "sss导色色_城市色彩导视设计_品牌色彩解决方案",
+      "inLanguage": "zh-CN"
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* mobile nav */
+  var burger = document.getElementById('burger');
+  var navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2400);
+  }
+
+  /* copy / share */
+  document.querySelectorAll('[data-toast]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var msg = btn.getAttribute('data-toast');
+      if(btn.textContent.indexOf('复制') > -1 && navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(location.href).catch(function(){});
+      }
+      showToast(msg);
+    });
+  });
+
+  /* likes */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var n = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      n = liked ? n + 1 : n - 1;
+      btn.setAttribute('data-count', n);
+      numEl.textContent = n;
+      btn.firstChild.textContent = liked ? '♥ 已喜欢 ' : '♡ 喜欢 ';
+    });
+  });
+
+  /* filter + search */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var projects = Array.prototype.slice.call(document.querySelectorAll('#caseGrid .project'));
+  var searchInput = document.getElementById('caseSearch');
+  var noResult = document.getElementById('noResult');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    projects.forEach(function(p){
+      var type = p.getAttribute('data-type');
+      var keys = (p.getAttribute('data-keys') || '') + ' ' + p.textContent.toLowerCase();
+      var okType = activeFilter === 'all' || type === activeFilter;
+      var okText = q === '' || keys.toLowerCase().indexOf(q) > -1;
+      var show = okType && okText;
+      p.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){
+        c.classList.remove('active');
+        c.setAttribute('aria-pressed','false');
+      });
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+
+  /* faq accordion */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      q.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      var panel = q.nextElementSibling;
+      if(expanded){
+        panel.style.maxHeight = '0px';
+      }else{
+        panel.style.maxHeight = panel.scrollHeight + 20 + 'px';
+      }
+    });
+  });
+
+  /* cta form */
+  var form = document.getElementById('ctaForm');
+  var note = document.getElementById('formNote');
+  var emailInput = document.getElementById('ctaEmail');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = emailInput.value.trim();
+    if(!v){
+      note.textContent = '请填写邮箱或电话，方便我们回复你。';
+      note.style.color = '#ffd9a8';
+      emailInput.focus();
+      return;
+    }
+    note.textContent = '已收到你的咨询，sss导色色将在一至两个工作日内联系你。';
+    note.style.color = '#d6ffe6';
+    emailInput.value = '';
+    showToast('预约信息已提交');
+  });
+
+  /* back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){
+      toTop.classList.add('show');
+    }else{
+      toTop.classList.remove('show');
+    }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* current year / initial */
+  applyFilter();
+})();
+</script>
+</body>
+</html>
