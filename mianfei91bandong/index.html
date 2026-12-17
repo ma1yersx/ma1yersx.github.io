@@ -1,0 +1,661 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>免费91版动漫_高清免费动漫观看入口_免费91版动漫在线播放</title>
+<meta name="description" content="免费91版动漫是专注高清免费动漫观看的在线平台，提供免费91版动漫在线播放、最新番剧合集与分类筛选，无需注册即刻追番。">
+<meta name="keywords" content="免费91版动漫,免费91版动漫在线播放,高清免费动漫观看,免费追番平台">
+<link rel="canonical" href="https://www.example.com/">
+<meta property="og:title" content="免费91版动漫_高清免费动漫观看入口">
+<meta property="og:description" content="免费91版动漫在线播放平台，高清流畅追番，分类清晰，移动端适配。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#3d5afe;
+  --brand-d:#1e3ac9;
+  --brand-l:#e8ecff;
+  --accent:#ff5c8a;
+  --ink:#1a1d2b;
+  --ink-2:#4a5068;
+  --line:#dfe3f0;
+  --bg:#f5f7fd;
+  --white:#ffffff;
+  --radius:14px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  background:var(--bg);color:var(--ink);line-height:1.75;font-size:clamp(.95rem,.4vw + .9rem,1.05rem);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:none;background:none}
+.wrap{width:min(1180px,92%);margin:0 auto}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand-l);color:var(--brand-d)}
+
+/* header */
+header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 0}
+.logo{display:flex;align-items:center;gap:.5rem;font-weight:800;font-size:1.15rem;color:var(--brand-d);letter-spacing:.5px}
+.logo i{width:32px;height:32px;border-radius:9px;background:linear-gradient(135deg,var(--brand),var(--accent));display:grid;place-items:center;color:#fff;font-style:normal;font-size:.95rem;font-weight:800}
+.menu{display:flex;gap:1.2rem;align-items:center;list-style:none;font-size:.95rem}
+.menu a{padding:.35rem .1rem;color:var(--ink-2);border-bottom:2px solid transparent;transition:.2s}
+.menu a:hover,.menu a:focus-visible{color:var(--brand-d);border-color:var(--brand)}
+.burger{display:none;width:42px;height:42px;border-radius:10px;background:var(--brand-l);place-items:center;flex-direction:column;gap:5px}
+.burger span{width:18px;height:2px;background:var(--brand-d);display:block;transition:.25s}
+.searchbox{display:flex;align-items:center;gap:.4rem}
+.searchbox input{
+  width:clamp(120px,18vw,220px);padding:.5rem .75rem;border:1px solid var(--line);
+  border-radius:999px;background:#fff;font:inherit;font-size:.9rem;color:var(--ink);
+}
+.searchbox input:focus{border-color:var(--brand)}
+.searchbox button{padding:.5rem 1rem;border-radius:999px;background:var(--brand);color:#fff;font-size:.88rem;font-weight:600;transition:.2s}
+.searchbox button:hover{background:var(--brand-d)}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(900px 400px at 88% -10%,rgba(61,90,254,.18),transparent 60%),
+    radial-gradient(700px 380px at 5% 110%,rgba(255,92,138,.14),transparent 60%),
+    linear-gradient(180deg,#ffffff,var(--bg));
+  padding:clamp(2.4rem,6vw,4.5rem) 0 clamp(2rem,5vw,3.4rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3.5rem);align-items:center}
+.tagline{display:inline-block;background:var(--brand-l);color:var(--brand-d);font-size:.82rem;font-weight:700;padding:.3rem .8rem;border-radius:999px;letter-spacing:.5px}
+h1{font-size:clamp(1.7rem,4.2vw,2.7rem);line-height:1.28;margin:1rem 0 .9rem;letter-spacing:-.5px}
+h1 em{font-style:normal;color:var(--brand)}
+.hero p{color:var(--ink-2);max-width:46rem}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.btn{padding:.75rem 1.6rem;border-radius:999px;font-weight:700;font-size:.95rem;transition:.22s;display:inline-block}
+.btn-p{background:var(--brand);color:#fff;box-shadow:0 8px 22px rgba(61,90,254,.28)}
+.btn-p:hover{background:var(--brand-d);transform:translateY(-2px)}
+.btn-g{background:#fff;color:var(--brand-d);border:1.5px solid var(--line)}
+.btn-g:hover{border-color:var(--brand);transform:translateY(-2px)}
+.hero-stats{display:flex;gap:1.8rem;margin-top:2rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.5rem;color:var(--brand-d)}
+.hero-stats div span{font-size:.82rem;color:var(--ink-2)}
+.hero-art{border-radius:var(--radius);overflow:hidden;box-shadow:0 24px 60px rgba(26,29,43,.16);border:1px solid var(--line)}
+.hero-art img{aspect-ratio:4/3;object-fit:cover;width:100%}
+
+/* sections */
+section{padding:clamp(2.2rem,5vw,3.8rem) 0}
+.sec-head{max-width:52rem;margin-bottom:1.8rem}
+.sec-head h2{font-size:clamp(1.35rem,2.6vw,1.85rem);letter-spacing:-.3px}
+.sec-head p{color:var(--ink-2);margin-top:.5rem}
+
+/* tags */
+.tags{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem}
+.tags button{
+  padding:.42rem 1.05rem;border-radius:999px;background:#fff;border:1px solid var(--line);
+  color:var(--ink-2);font-size:.86rem;transition:.2s
+}
+.tags button:hover{border-color:var(--brand);color:var(--brand-d)}
+.tags button.on{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+
+/* cards */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(260px,100%),1fr));gap:1.4rem}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s,border-color .25s
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 18px 40px rgba(26,29,43,.12);border-color:#c9d2f7}
+.card .thumb{position:relative;aspect-ratio:16/10;overflow:hidden;background:var(--brand-l)}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .thumb img{transform:scale(1.06)}
+.card .badge{position:absolute;left:.7rem;top:.7rem;background:rgba(26,29,43,.78);color:#fff;font-size:.72rem;padding:.18rem .55rem;border-radius:6px;backdrop-filter:blur(4px)}
+.card .body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.card h3{font-size:1.02rem;line-height:1.45}
+.card p{font-size:.86rem;color:var(--ink-2);flex:1}
+.card .meta{display:flex;justify-content:space-between;align-items:center;font-size:.78rem;color:#8890a8;margin-top:.35rem}
+.like{padding:.28rem .65rem;border-radius:999px;background:var(--brand-l);color:var(--brand-d);font-size:.78rem;font-weight:600;transition:.2s}
+.like:hover{background:#d6dcff}
+.like.on{background:var(--accent);color:#fff}
+
+/* filter empty */
+.empty{grid-column:1/-1;text-align:center;padding:2.5rem 1rem;color:var(--ink-2);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* features */
+.feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr));gap:1.3rem}
+.feat article{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem 1.4rem;transition:.25s}
+.feat article:hover{border-color:#c9d2f7;box-shadow:0 14px 34px rgba(26,29,43,.09);transform:translateY(-3px)}
+.feat .ico{width:46px;height:46px;border-radius:12px;background:var(--brand-l);display:grid;place-items:center;font-size:1.25rem;margin-bottom:.9rem}
+.feat h3{font-size:1.05rem;margin-bottom:.4rem}
+.feat p{font-size:.9rem;color:var(--ink-2)}
+
+/* article / long text */
+.article{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:clamp(1.4rem,3vw,2.4rem)}
+.article h2{font-size:clamp(1.3rem,2.4vw,1.7rem);margin-bottom:1rem}
+.article h3{font-size:1.08rem;margin:1.6rem 0 .5rem;color:var(--brand-d)}
+.article p{color:var(--ink-2);margin-bottom:.9rem}
+.article ul{margin:0 0 1rem 1.2rem;color:var(--ink-2)}
+.article li{margin-bottom:.4rem}
+.article .quote{border-left:4px solid var(--brand);background:var(--brand-l);padding:.9rem 1.1rem;border-radius:0 10px 10px 0;color:var(--ink);font-size:.94rem;margin:1.2rem 0}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:1.2rem;counter-reset:s}
+.steps div{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;position:relative}
+.steps div::before{counter-increment:s;content:counter(s);position:absolute;top:-14px;left:1.2rem;width:32px;height:32px;border-radius:50%;background:var(--brand);color:#fff;display:grid;place-items:center;font-weight:700;font-size:.9rem}
+.steps h3{margin-top:.5rem;font-size:1.02rem;margin-bottom:.4rem}
+.steps p{font-size:.88rem;color:var(--ink-2)}
+
+/* faq */
+.faq{display:grid;gap:.8rem}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.95rem 1.15rem;transition:.2s}
+.faq details[open]{border-color:#c3cdf8;box-shadow:0 10px 26px rgba(26,29,43,.07)}
+.faq summary{font-weight:700;font-size:.98rem;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--brand);font-weight:700;transition:.2s}
+.faq details[open] summary::after{content:"－"}
+.faq p{font-size:.9rem;color:var(--ink-2);margin-top:.6rem}
+
+/* cta band */
+.band{background:linear-gradient(120deg,var(--brand-d),var(--brand) 60%,#6d7dff);color:#fff;border-radius:20px;padding:clamp(1.8rem,4vw,2.8rem);display:flex;flex-wrap:wrap;gap:1.2rem;justify-content:space-between;align-items:center}
+.band h2{font-size:clamp(1.25rem,2.4vw,1.7rem);color:#fff}
+.band p{color:rgba(255,255,255,.88);font-size:.93rem;max-width:36rem;margin-top:.4rem}
+.band .btn{background:#fff;color:var(--brand-d)}
+
+/* footer */
+footer{background:#151827;color:#b6bccf;padding:clamp(2rem,4vw,2.8rem) 0 1.2rem;margin-top:1rem}
+.fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+footer h4{color:#fff;font-size:.98rem;margin-bottom:.7rem}
+footer ul{list-style:none;display:grid;gap:.42rem;font-size:.88rem}
+footer a:hover{color:#fff}
+footer p{font-size:.88rem}
+.copy{border-top:1px solid #262b40;margin-top:1.8rem;padding-top:1rem;font-size:.8rem;color:#8b92aa;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* toast + top */
+#toast{position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);background:#1a1d2b;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:200}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#top{position:fixed;right:22px;bottom:26px;width:46px;height:46px;border-radius:50%;background:var(--brand);color:#fff;display:grid;place-items:center;box-shadow:0 10px 24px rgba(61,90,254,.35);opacity:0;pointer-events:none;transition:.3s;z-index:150;font-size:1.05rem}
+#top.show{opacity:1;pointer-events:auto}
+#top:hover{background:var(--brand-d)}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-art{order:-1}
+  .fgrid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .burger{display:flex}
+  .menu{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem 4%;gap:0;
+    display:none;box-shadow:0 16px 30px rgba(26,29,43,.1)
+  }
+  .menu.open{display:flex}
+  .menu li{border-bottom:1px solid var(--line)}
+  .menu li:last-child{border-bottom:none}
+  .menu a{display:block;padding:.85rem .2rem}
+  .searchbox input{width:38vw}
+  .hero-stats{gap:1.2rem}
+  .fgrid{grid-template-columns:1fr}
+  #top{right:14px;bottom:16px}
+}
+@media (max-width:480px){
+  .searchbox input{display:none}
+  .logo{font-size:1rem}
+  .band{text-align:center;justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#top-anchor" aria-label="免费91版动漫 首页">
+      <i>91</i>免费91版动漫
+    </a>
+    <nav aria-label="主导航">
+      <ul class="menu" id="menu">
+        <li><a href="#library">动漫片库</a></li>
+        <li><a href="#features">平台特色</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#review">编辑点评</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+    <div class="searchbox">
+      <input type="search" id="q" placeholder="搜索动漫名称/标签" aria-label="搜索动漫">
+      <button type="button" id="searchBtn">搜索</button>
+    </div>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="top-anchor">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="tagline">高清流畅 · 免费在线追番</span>
+        <h1>免费91版动漫，<em>高清在线观看</em>的番剧新选择</h1>
+        <p>免费91版动漫聚合当季新番、经典长篇与高分剧场版，采用多线路加载与移动端优先播放体验。无需注册、无需付费，打开页面即可进入免费91版动漫在线播放，按年份、题材、地区、热度快速定位想看的内容。</p>
+        <div class="hero-cta">
+          <a class="btn btn-p" href="#library">进入动漫片库</a>
+          <a class="btn btn-g" href="#guide">查看观看指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12000+</strong><span>收录番剧</span></div>
+          <div><strong>98%</strong><span>播放成功率</span></div>
+          <div><strong>1080P</strong><span>高清画质</span></div>
+          <div><strong>7×24</strong><span>持续更新</span></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="https://picsum.photos/seed/animehero91/900/675" alt="免费91版动漫首页展示的高清动漫观看画面" width="900" height="675" loading="eager">
+      </div>
+    </div>
+  </section>
+
+  <section id="library">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>动漫片库：按题材快速找到想看的番</h2>
+        <p>点击下方标签即可实时筛选，列表会随关键词搜索联动更新。所有条目均为免费91版动漫在线播放片源，更新节奏以当季新番为准。</p>
+      </div>
+
+      <div class="tags" id="tags" role="group" aria-label="题材标签筛选">
+        <button type="button" class="on" data-tag="全部">全部</button>
+        <button type="button" data-tag="热血">热血</button>
+        <button type="button" data-tag="治愈">治愈</button>
+        <button type="button" data-tag="悬疑">悬疑</button>
+        <button type="button" data-tag="校园">校园</button>
+        <button type="button" data-tag="科幻">科幻</button>
+        <button type="button" data-tag="国漫">国漫</button>
+      </div>
+
+      <div class="grid" id="list">
+        <article class="card" data-tag="热血" data-name="星轨之路">
+          <div class="thumb"><span class="badge">热血 · 2026新番</span><img src="https://picsum.photos/seed/animea01/640/400" alt="动漫《星轨之路》热血战斗场景剧照" loading="lazy" width="640" height="400"></div>
+          <div class="body">
+            <h3>星轨之路</h3>
+            <p>少年驾驶老式机甲穿越轨道城，为寻找失踪的兄长而踏上逐星旅程，战斗分镜风格突出。</p>
+            <div class="meta"><span>更新至 12/24 话</span><button class="like" data-like="1286" type="button">♥ 1286</button></div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="治愈" data-name="风起七日">
+          <div class="thumb"><span class="badge">治愈 · 高分推荐</span><img src="https://picsum.photos/seed/animea02/640/400" alt="动漫《风起七日》海边小镇治愈系场景" loading="lazy" width="640" height="400"></div>
+          <div class="body">
+            <h3>风起七日</h3>
+            <p>七个连续的小故事，记录一座海边小镇的日常，画面安静柔和，适合深夜放松观看。</p>
+            <div class="meta"><span>全 7 话完结</span><button class="like" data-like="842" type="button">♥ 842</button></div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="悬疑" data-name="雾港谜案">
+          <div class="thumb"><span class="badge">悬疑 · 剧情向</span><img src="https://picsum.photos/seed/animea03/640/400" alt="动漫《雾港谜案》雨夜港口悬疑剧照" loading="lazy" width="640" height="400"></div>
+          <div class="body">
+            <h3>雾港谜案</h3>
+            <p>一座常年被雾笼罩的港口城市里，一桩旧案牵出三层线索，节奏紧凑，层层反转。</p>
+            <div class="meta"><span>更新至 08/13 话</span><button class="like" data-like="1105" type="button">♥ 1105</button></div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="校园" data-name="四月的练习室">
+          <div class="thumb"><span class="badge">校园 · 免费播放</span><img src="https://picsum.photos/seed/animea04/640/400" alt="动漫《四月的练习室》校园社团练习场景" loading="lazy" width="640" height="400"></div>
+          <div class="body">
+            <h3>四月的练习室</h3>
+            <p>放学后的旧琴房，四名同学因为一次比赛重新组队，讲述排练、退赛与坚持的成长故事。</p>
+            <div class="meta"><span>全 13 话</span><button class="like" data-like="967" type="button">♥ 967</button></div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="科幻" data-name="第二座黎明">
+          <div class="thumb"><span class="badge">科幻 · 世界观宏大</span><img src="https://picsum.photos/seed/animea05/640/400" alt="动漫《第二座黎明》未来城市群像与飞船" loading="lazy" width="640" height="400"></div>
+          <div class="body">
+            <h3>第二座黎明</h3>
+            <p>地球资源枯竭后，人类在城市轨道上建立第二家园，一场关于能源分配的辩论走向了边缘。</p>
+            <div class="meta"><span>更新至 18/24 话</span><button class="like" data-like="1543" type="button">♥ 1543</button></div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="国漫" data-name="山河笔墨">
+          <div class="thumb"><span class="badge">国漫 · 水墨风</span><img src="https://picsum.photos/seed/animea06/640/400" alt="国漫《山河笔墨》水墨风山水人物画面" loading="lazy" width="640" height="400"></div>
+          <div class="body">
+            <h3>山河笔墨</h3>
+            <p>以水墨笔触描绘的少年游历故事，章节之间以山水画的留白衔接，被称为风格化代表作。</p>
+            <div class="meta"><span>全 12 话</span><button class="like" data-like="1210" type="button">♥ 1210</button></div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="热血" data-name="铁砂战纪">
+          <div class="thumb"><span class="badge">热血 · 长篇连载</span><img src="https://picsum.photos/seed/animea07/640/400" alt="动漫《铁砂战纪》竞技场对战画面" loading="lazy" width="640" height="400"></div>
+          <div class="body">
+            <h3>铁砂战纪</h3>
+            <p>竞技场格斗为主线，辅以装备改造系统，每季均设有独立的队伍招募篇章，适合连续观看。</p>
+            <div class="meta"><span>更新至 44/52 话</span><button class="like" data-like="735" type="button">♥ 735</button></div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="治愈" data-name="面馆的第三个雨天">
+          <div class="thumb"><span class="badge">治愈 · 美食系</span><img src="https://picsum.photos/seed/animea08/640/400" alt="动漫《面馆的第三个雨天》暖色面馆场景" loading="lazy" width="640" height="400"></div>
+          <div class="body">
+            <h3>面馆的第三个雨天</h3>
+            <p>一间只在雨天营业的小面馆，用一碗面交换一个故事，叙事温柔，单元剧结构。</p>
+            <div class="meta"><span>全 10 话</span><button class="like" data-like="1098" type="button">♥ 1098</button></div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="悬疑" data-name="无名钟楼">
+          <div class="thumb"><span class="badge">悬疑 · 奇幻</span><img src="https://picsum.photos/seed/animea09/640/400" alt="动漫《无名钟楼》钟楼夜景与人物剪影" loading="lazy" width="640" height="400"></div>
+          <div class="body">
+            <h3>无名钟楼</h3>
+            <p>每到整点，钟楼会多出一格刻度。一名钟表匠学员发现，每一格都对应一位失踪者的记忆。</p>
+            <div class="meta"><span>更新至 06/12 话</span><button class="like" data-like="632" type="button">♥ 632</button></div>
+          </div>
+        </article>
+
+        <div class="empty" id="empty" hidden>没有找到匹配的动漫，试试更换标签或减少关键词。</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>平台特色：免费91版动漫的四个体验支点</h2>
+        <p>我们把播放体验拆分为加载、画质、检索和适配四条线分别优化，让免费91版动漫在线播放不再意味着卡顿和广告中断。</p>
+      </div>
+      <div class="feat">
+        <article>
+          <div class="ico" aria-hidden="true">⚡</div>
+          <h3>多线路智能切换</h3>
+          <p>同一集内容提供多条备用线路，系统会依据当前网络延迟自动择优。遇到缓冲时，切换线路只需一次点击，播放进度自动保留。</p>
+        </article>
+        <article>
+          <div class="ico" aria-hidden="true">🎬</div>
+          <h3>1080P 高清画质</h3>
+          <p>片源统一转码至多档码率，弱网环境自动降档，宽屏设备可切换到 1080P。画面保留原始字幕与片头片尾，不做裁切。</p>
+        </article>
+        <article>
+          <div class="ico" aria-hidden="true">🔍</div>
+          <h3>标签与片名双检索</h3>
+          <p>支持按题材标签、更新年份与片名拼音首字母过滤，输入即筛，不需要翻页。检索结果与片库内容保持一致，避免出现无效跳转。</p>
+        </article>
+        <article>
+          <div class="ico" aria-hidden="true">📱</div>
+          <h3>移动端优先适配</h3>
+          <p>竖屏浏览时列表自动转为单列，播放区占满可视宽度；横屏时自动切换剧场模式。断线后回到页面，上次观看集数会高亮提示。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>观看指南：四步进入免费91版动漫在线播放</h2>
+        <p>首次访问的用户可以按下面的顺序操作，全程无需注册账号，也不需要使用第三方客户端。</p>
+      </div>
+      <div class="steps">
+        <div>
+          <h3>选择片源</h3>
+          <p>在动漫片库中使用标签筛选，或直接在搜索框输入片名片段，结果列表会根据输入实时过滤。</p>
+        </div>
+        <div>
+          <h3>确认剧集</h3>
+          <p>进入详情后查看更新进度与总集数，选择想看的一集。连载中的作品会标注最新话数，避免漏看。</p>
+        </div>
+        <div>
+          <h3>调整画质</h3>
+          <p>播放器默认按网络情况选择档位，可在播放器内手动切换到 1080P，切换后无需重新加载整集。</p>
+        </div>
+        <div>
+          <h3>收藏与续播</h3>
+          <p>点亮收藏按钮后，该作品会出现在个人片单顶部；下次打开页面，未看完的集数会带醒目提示。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="review">
+    <div class="wrap">
+      <div class="article">
+        <h2>编辑点评：为什么值得为免费91版动漫留一个书签</h2>
+        <p>追番这件事，真正消耗耐心的往往不是剧情本身，而是打开页面之后要连续面对弹窗、跳转和加载失败。免费91版动漫在这一环节上做了减法：片库列表不插入跳转层，点开即进入播放页，返回列表时筛选状态保持不变。对习惯了在碎片时间追番的用户来说，这种连续性比任何宣传语都更实际。</p>
+        <p>从内容结构上看，片库把当季新番、完结长篇与剧场版拆成独立入口，并用题材标签做横向串联。热血、治愈、悬疑、校园、科幻、国漫六个大类覆盖了大部分日常搜索场景，标签与搜索框可以叠加使用，比如先选悬疑，再输入片名中的关键词，列表会同步收窄。相比只提供单一排序的同类页面，这种组合检索更接近用户真正找片时的思考顺序。</p>
+        <div class="quote">看完一集之后最想做的事是继续下一集，而不是重新寻找入口——这是我们设计免费91版动漫播放动线的核心判断。</div>
+        <h3>画质与字幕的取舍</h3>
+        <p>部分平台为了节省带宽，会把画面整体压低，人物面部细节在远景镜头里几乎糊成一片。免费91版动漫在高码率档位保留了更多线条细节，尤其是打斗场景和特效段落，轮廓边缘的锐度明显更好。字幕方面保留原始时间轴，不做提前或延迟的批量修正，因此在快节奏对白中也不会出现错位感。若网络出现波动，播放器会先降低码率再考虑暂停，避免频繁中断。</p>
+        <h3>适合哪些用户</h3>
+        <ul>
+          <li>只想在通勤路上随手看两集、不愿填写注册信息的轻度用户；</li>
+          <li>需要按题材快速扫片、喜欢用标签组合筛选的重度追番用户；</li>
+          <li>用平板或手机竖屏观看、对移动端适配要求较高的用户；</li>
+          <li>想补齐某一年份经典作品、需要连续观看整季的补番用户。</li>
+        </ul>
+        <h3>使用建议</h3>
+        <p>建议把免费91版动漫的片库页加入浏览器书签，而不是记住某一集的地址。因为连载作品会持续更新，片库页始终指向最新话数；收藏功能则用来保存当前在追的作品，两部分分工明确。如果同时追多部作品，每次进入片库先看标签计数，再进片单，能显著减少来回翻找的时间。对画面有要求的用户，可在开始播放后先手动选择高清档位，再继续观看，避免中途切换造成的短暂缓冲。</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="band">
+        <div>
+          <h2>现在就打开你的追番清单</h2>
+          <p>免费91版动漫片库已收录 12000 余部作品，新番每季同步上架。点击进入片库，用标签找出今晚想看的那一部。</p>
+        </div>
+        <a class="btn" href="#library">前往片库</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>常见问答</h2>
+        <p>关于免费91版动漫在线播放的常见疑问，点击标题可展开查看答案。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>免费91版动漫需要注册或付费吗？</summary>
+          <p>不需要。片库浏览、搜索筛选与在线播放均无需完成注册流程，也不设付费墙。部分作品会分集更新，但更新进度普遍与当季播出节奏同步。</p>
+        </details>
+        <details>
+          <summary>播放卡顿应该怎么处理？</summary>
+          <p>先检查当前网络是否稳定，然后在播放器内切换备用线路；若为移动网络，建议降低一档画质。切换线路时会保留当前进度，不需要重新定位时间点。</p>
+        </details>
+        <details>
+          <summary>标签筛选和搜索可以同时使用吗？</summary>
+          <p>可以。先选择题材标签，再在搜索框输入片名片段，列表会按两个条件同时收窄。清空搜索框或点击"全部"标签即可恢复完整列表。</p>
+        </details>
+        <details>
+          <summary>为什么有的作品显示"更新中"但没有最新集？</summary>
+          <p>"更新中"表示该作仍在连载，片库会在新集上线后同步刷新话数。若话数长时间未变化，通常与片源上架节奏有关，可稍后重新进入详情确认。</p>
+        </details>
+        <details>
+          <summary>收藏的作品会保存多久？</summary>
+          <p>收藏状态保存在当前浏览器的本地记录中，清理浏览器数据后需要重新点亮。建议同时把片库页加入书签，作为二次入口。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <h4>免费91版动漫</h4>
+        <p>专注高清免费动漫观看与在线播放的片库平台，覆盖当季新番、完结长篇与剧场版，提供标签筛选、多线路播放与移动端适配体验。</p>
+      </div>
+      <div>
+        <h4>内容导航</h4>
+        <ul>
+          <li><a href="#library">动漫片库</a></li>
+          <li><a href="#features">平台特色</a></li>
+          <li><a href="#guide">观看指南</a></li>
+          <li><a href="#review">编辑点评</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门题材</h4>
+        <ul>
+          <li><a href="#library">热血番推荐</a></li>
+          <li><a href="#library">治愈系日常</a></li>
+          <li><a href="#library">悬疑推理</a></li>
+          <li><a href="#library">国漫水墨风</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助中心</h4>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#guide">播放设置</a></li>
+          <li><a href="#faq">收藏与续播</a></li>
+          <li><a href="#top-anchor">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 免费91版动漫 · 高清免费动漫观看平台</span>
+      <span>页面内容用于展示免费91版动漫在线播放体验</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="top" type="button" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"免费91版动漫",
+  "alternateName":"免费91版动漫在线播放",
+  "url":"https://www.example.com/",
+  "description":"免费91版动漫是专注高清免费动漫观看的在线平台，提供免费91版动漫在线播放、最新番剧合集与分类筛选。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"免费91版动漫需要注册或付费吗？","acceptedAnswer":{"@type":"Answer","text":"不需要。片库浏览、搜索筛选与在线播放均无需注册，也不设付费墙。"}},
+    {"@type":"Question","name":"播放卡顿应该怎么处理？","acceptedAnswer":{"@type":"Answer","text":"检查网络后切换备用线路，或降低一档画质，切换时会保留进度。"}},
+    {"@type":"Question","name":"标签筛选和搜索可以同时使用吗？","acceptedAnswer":{"@type":"Answer","text":"可以。先选题材标签，再在搜索框输入关键词，列表按双条件收窄。"}}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var toast=document.getElementById('toast');
+  var timer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer=setTimeout(function(){toast.classList.remove('show')},1800);
+  }
+
+  /* 移动端导航折叠 */
+  var burger=document.getElementById('burger');
+  var menu=document.getElementById('menu');
+  burger.addEventListener('click',function(){
+    var open=menu.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+  });
+  menu.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      menu.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* 标签筛选 + 搜索过滤 */
+  var tagsBox=document.getElementById('tags');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#list .card'));
+  var emptyBox=document.getElementById('empty');
+  var input=document.getElementById('q');
+  var currentTag='全部';
+
+  function applyFilter(){
+    var kw=(input.value||'').trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var tag=card.getAttribute('data-tag');
+      var name=card.getAttribute('data-name').toLowerCase();
+      var text=card.textContent.toLowerCase();
+      var tagOK=(currentTag==='全部'||tag===currentTag);
+      var kwOK=(kw===''||name.indexOf(kw)>-1||text.indexOf(kw)>-1);
+      var ok=tagOK&&kwOK;
+      card.style.display=ok?'':'none';
+      if(ok)shown++;
+    });
+    emptyBox.hidden=shown>0;
+  }
+
+  tagsBox.addEventListener('click',function(e){
+    var btn=e.target.closest('button');
+    if(!btn)return;
+    tagsBox.querySelectorAll('button').forEach(function(b){b.classList.remove('on')});
+    btn.classList.add('on');
+    currentTag=btn.getAttribute('data-tag');
+    applyFilter();
+  });
+
+  var searchBtn=document.getElementById('searchBtn');
+  searchBtn.addEventListener('click',function(){
+    applyFilter();
+    if(input.value.trim()===''){
+      showToast('请输入片名或关键词');
+    }else{
+      var n=cards.filter(function(c){return c.style.display!=='none'}).length;
+      showToast(n>0?'找到 '+n+' 部相关作品':'没有找到相关作品');
+    }
+  });
+  input.addEventListener('input',applyFilter);
+  input.addEventListener('keydown',function(e){
+    if(e.key==='Enter'){e.preventDefault();searchBtn.click();}
+  });
+
+  /* 点赞交互 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    var base=parseInt(btn.getAttribute('data-like'),10);
+    var on=false;
+    btn.addEventListener('click',function(){
+      on=!on;
+      btn.classList.toggle('on',on);
+      btn.textContent=(on?'♥ ':'♥ ')+(on?base+1:base);
+      showToast(on?'已点赞，感谢支持':'已取消点赞');
+    });
+  });
+
+  /* 回到顶部 */
+  var topBtn=document.getElementById('top');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){topBtn.classList.add('show')}else{topBtn.classList.remove('show')}
+  },{passive:true});
+  topBtn.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
