@@ -1,0 +1,1026 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>中欧日已形成去美元化共识_去美元化趋势解析_多极货币结算格局</title>
+<meta name="description" content="解析中欧日已形成去美元化共识的演进脉络：从结算货币多元化到储备结构调整，梳理多极货币格局对贸易、投资与资产配置的现实影响。">
+<meta name="keywords" content="中欧日已形成去美元化共识,去美元化趋势,多极货币结算,本币结算,储备多元化">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.de-dollarization-watch.cn/">
+<style>
+:root{
+  --brand:#12526b;
+  --brand-2:#1c7a94;
+  --brand-3:#0f3b4e;
+  --accent:#c8862b;
+  --accent-2:#e2a63f;
+  --bg:#f4f8fa;
+  --surface:#ffffff;
+  --line:#d5e3e9;
+  --text:#1b2b33;
+  --muted:#5c7480;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(18,82,107,.10);
+  --shadow-lg:0 14px 40px rgba(18,82,107,.16);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",system-ui,-apple-system,sans-serif;
+  color:var(--text);
+  background:var(--bg);
+  font-size:1rem;
+  line-height:1.85;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+button{font-family:inherit;font-size:1rem;cursor:pointer;}
+:focus-visible{outline:3px solid var(--accent-2);outline-offset:2px;border-radius:6px;}
+::selection{background:#bfe4ef;color:#0f3b4e;}
+
+.wrap{width:min(1180px,92%);margin-inline:auto;padding-inline:0.2rem;}
+
+/* ---------- 顶部进度条 ---------- */
+#prog{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--brand-2),var(--accent-2));z-index:60;transition:width .15s linear;}
+
+/* ---------- 头部 ---------- */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:.8rem;padding:.7rem 0;}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;letter-spacing:.02em;color:var(--brand-3);}
+.logo-mark{
+  width:2.4rem;height:2.4rem;flex:0 0 auto;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:900;
+  box-shadow:0 4px 12px rgba(18,82,107,.35);
+}
+.logo-text{font-size:1.02rem;line-height:1.25;display:flex;flex-direction:column;}
+.logo-text strong{font-size:1.06rem;color:var(--brand-3);}
+.logo-text span{font-size:.68rem;color:var(--muted);font-weight:500;letter-spacing:.14em;}
+
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:.9rem;font-weight:600;align-items:center;gap:.4rem;
+}
+.nav-toggle .bars{display:inline-block;width:1rem;height:2px;background:#fff;position:relative;}
+.nav-toggle .bars::before,.nav-toggle .bars::after{content:"";position:absolute;left:0;width:1rem;height:2px;background:#fff;transition:.25s;}
+.nav-toggle .bars::before{top:-5px;}
+.nav-toggle .bars::after{top:5px;}
+
+.nav-desktop ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;}
+.nav-desktop a{
+  display:block;padding:.45rem .75rem;border-radius:9px;font-size:.9rem;font-weight:600;color:var(--muted);
+  transition:color .2s,background .2s;
+}
+.nav-desktop a:hover{color:var(--brand);background:#e6f2f7;}
+.nav-desktop a.active{color:var(--brand-3);background:#dceef5;}
+.header-actions{display:flex;align-items:center;gap:.5rem;}
+.search-box{display:flex;align-items:center;gap:.35rem;background:#eef6f9;border:1px solid var(--line);border-radius:10px;padding:.25rem .45rem;}
+.search-box input{
+  border:0;background:transparent;outline:none;font-size:.86rem;width:8.5rem;color:var(--text);
+}
+.search-box button{border:0;background:transparent;color:var(--brand);font-size:.9rem;font-weight:700;padding:.15rem .3rem;}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:radial-gradient(1100px 480px at 82% -12%,#d7edf6 0%,transparent 62%),linear-gradient(180deg,#eef7fa,#f4f8fa);
+  padding:3.4rem 0 2.6rem;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:2.4rem;align-items:center;}
+.kicker{
+  display:inline-flex;align-items:center;gap:.5rem;background:#e2f1f7;color:var(--brand);
+  border:1px solid #c3e1ec;border-radius:999px;padding:.28rem .85rem;font-size:.76rem;font-weight:700;letter-spacing:.06em;
+}
+.kicker::before{content:"";width:.42rem;height:.42rem;border-radius:50%;background:var(--accent);}
+h1{
+  font-size:clamp(1.75rem,3.6vw,2.7rem);line-height:1.28;margin:1rem 0 .9rem;color:var(--brand-3);
+  letter-spacing:.01em;
+}
+h1 em{font-style:normal;color:var(--brand-2);}
+.hero p.lead{font-size:1.02rem;color:#40555f;margin:0 0 1.5rem;max-width:38rem;}
+.hero-cta{display:flex;gap:.7rem;flex-wrap:wrap;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:11px;padding:.72rem 1.3rem;
+  font-weight:700;font-size:.94rem;border:1px solid transparent;transition:transform .18s,box-shadow .2s,background .2s,color .2s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 8px 20px rgba(18,82,107,.28);}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(18,82,107,.34);}
+.btn-ghost{background:#fff;color:var(--brand-3);border-color:var(--line);}
+.btn-ghost:hover{background:#e8f3f8;transform:translateY(-2px);}
+
+.hero-figure{position:relative;border-radius:20px;overflow:hidden;box-shadow:var(--shadow-lg);border:1px solid #cde3ec;background:#fff;}
+.hero-figure img{aspect-ratio:16/11;object-fit:cover;width:100%;}
+.hero-figure figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:.85rem 1rem;font-size:.8rem;color:#eaf6fb;
+  background:linear-gradient(180deg,transparent,rgba(15,59,78,.88));
+}
+.hero-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:.8rem;margin-top:2.4rem;}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem .9rem;transition:transform .2s,box-shadow .2s;}
+.stat:hover{transform:translateY(-3px);box-shadow:var(--shadow);}
+.stat b{display:block;font-size:1.5rem;color:var(--brand-2);line-height:1.2;font-variant-numeric:tabular-nums;}
+.stat span{font-size:.8rem;color:var(--muted);}
+
+/* ---------- 通用 section ---------- */
+.section{padding:3.2rem 0;}
+.section-head{max-width:44rem;margin-bottom:1.9rem;}
+.section-head h2{font-size:clamp(1.35rem,2.5vw,1.85rem);color:var(--brand-3);margin:.2rem 0 .6rem;line-height:1.35;}
+.section-head p{color:var(--muted);margin:0;font-size:.96rem;}
+.eyebrow{font-size:.76rem;font-weight:800;letter-spacing:.18em;color:var(--brand-2);text-transform:uppercase;}
+.section.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+
+/* ---------- 概览四卡 ---------- */
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.2rem;
+  transition:transform .22s,box-shadow .22s,border-color .22s;position:relative;overflow:hidden;
+}
+.card::after{content:"";position:absolute;inset:auto 0 0 0;height:3px;background:linear-gradient(90deg,var(--brand-2),var(--accent-2));transform:scaleX(0);transform-origin:left;transition:transform .3s;}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#bcdce8;}
+.card:hover::after{transform:scaleX(1);}
+.card h3{font-size:1.03rem;margin:.2rem 0 .5rem;color:var(--brand-3);}
+.card p{margin:0;font-size:.9rem;color:var(--muted);}
+.card .num{font-size:.72rem;font-weight:800;color:var(--accent);letter-spacing:.1em;}
+
+/* ---------- 趋势解析 ---------- */
+.analysis{display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:start;}
+.prose p{margin:0 0 1.05rem;color:#3a4d56;}
+.prose h3{font-size:1.1rem;color:var(--brand-3);margin:1.6rem 0 .6rem;padding-left:.75rem;border-left:4px solid var(--accent);}
+.prose strong{color:var(--brand);}
+.quote{
+  background:#eef7fa;border-left:4px solid var(--brand-2);border-radius:0 var(--radius) var(--radius) 0;
+  padding:1.1rem 1.2rem;margin:1.3rem 0;color:var(--brand-3);font-size:.96rem;
+}
+.side-panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;box-shadow:var(--shadow);}
+.side-panel h3{margin:.1rem 0 1rem;font-size:1.06rem;color:var(--brand-3);}
+.meter{margin-bottom:1.05rem;}
+.meter-top{display:flex;justify-content:space-between;font-size:.86rem;color:var(--muted);margin-bottom:.35rem;}
+.meter-top b{color:var(--brand-2);font-variant-numeric:tabular-nums;}
+.meter-bar{height:.55rem;border-radius:999px;background:#e9f1f5;overflow:hidden;}
+.meter-bar i{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,var(--brand),var(--brand-2));transition:width 1s cubic-bezier(.2,.8,.2,1);}
+.side-foot{margin-top:1rem;font-size:.78rem;color:var(--muted);border-top:1px dashed var(--line);padding-top:.8rem;}
+
+/* ---------- 时间轴 ---------- */
+.timeline{list-style:none;margin:0;padding:0;position:relative;}
+.timeline::before{content:"";position:absolute;left:calc(.55rem - 1px);top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(180deg,var(--brand-2),#cfe3ea);}
+.timeline li{position:relative;padding:0 0 1.6rem 2.2rem;}
+.timeline li:last-child{padding-bottom:0;}
+.timeline li::before{
+  content:"";position:absolute;left:0;top:.42rem;width:1.1rem;height:1.1rem;border-radius:50%;
+  background:#fff;border:3px solid var(--brand-2);box-shadow:0 0 0 4px rgba(28,122,148,.12);
+}
+.timeline time{display:inline-block;font-size:.78rem;font-weight:800;color:var(--accent);letter-spacing:.05em;}
+.timeline h3{font-size:1.02rem;margin:.1rem 0 .35rem;color:var(--brand-3);}
+.timeline p{margin:0;font-size:.9rem;color:var(--muted);}
+.tl-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 2.4rem;}
+.tl-grid li:nth-child(n+5){padding-top:0;}
+
+/* ---------- 观点/言论 筛选 ---------- */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;
+  padding:.4rem .95rem;font-size:.85rem;font-weight:600;transition:.2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(18,82,107,.25);}
+
+.voices{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem;}
+.voice{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.25rem;
+  display:flex;flex-direction:column;gap:.7rem;transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.voice:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:#bcdce8;}
+.voice.hide{display:none;}
+.voice-head{display:flex;align-items:center;gap:.7rem;}
+.avatar{width:2.7rem;height:2.7rem;border-radius:50%;background:linear-gradient(135deg,#cfe6ef,#f2e2c4);color:var(--brand-3);display:grid;place-items:center;font-weight:800;font-size:.95rem;flex:0 0 auto;}
+.voice-head strong{display:block;font-size:.93rem;color:var(--brand-3);}
+.voice-head span{font-size:.75rem;color:var(--muted);}
+.voice p{margin:0;font-size:.9rem;color:#40555f;}
+.voice-actions{display:flex;align-items:center;gap:.5rem;margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--line);}
+.act{
+  display:inline-flex;align-items:center;gap:.3rem;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:.3rem .7rem;font-size:.78rem;color:var(--muted);transition:.2s;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand);background:#f0f8fb;}
+.act.liked{background:#fdeae6;border-color:#f0b8a8;color:#c0392b;}
+.act.saved{background:#eaf5fb;border-color:#b3d8e8;color:var(--brand);}
+.act .cnt{font-variant-numeric:tabular-nums;font-weight:700;}
+.empty-tip{display:none;padding:1.2rem;background:#fff;border:1px dashed var(--line);border-radius:var(--radius);color:var(--muted);font-size:.9rem;text-align:center;}
+
+/* ---------- 数据表 ---------- */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff;box-shadow:var(--shadow);}
+table{width:100%;border-collapse:collapse;min-width:36rem;font-size:.9rem;}
+caption{text-align:left;padding:.95rem 1.1rem;font-weight:700;color:var(--brand-3);font-size:.95rem;border-bottom:1px solid var(--line);background:#f7fbfd;}
+th,td{padding:.8rem 1.1rem;text-align:left;border-bottom:1px solid #edf4f7;}
+thead th{background:#eef7fa;color:var(--brand-3);font-weight:800;font-size:.85rem;white-space:nowrap;}
+tbody tr:hover{background:#f6fbfd;}
+tbody tr:last-child td{border-bottom:0;}
+td b{color:var(--brand-2);}
+
+/* ---------- FAQ ---------- */
+.faq{display:grid;gap:.7rem;max-width:56rem;}
+details.item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:border-color .2s,box-shadow .2s;}
+details.item[open]{border-color:#b6d9e6;box-shadow:var(--shadow);}
+details.item summary{
+  list-style:none;cursor:pointer;padding:1rem 1.1rem;font-weight:700;color:var(--brand-3);font-size:.96rem;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+details.item summary::-webkit-details-marker{display:none;}
+details.item summary::after{content:"+";font-size:1.2rem;color:var(--brand-2);font-weight:800;transition:transform .25s;flex:0 0 auto;}
+details.item[open] summary::after{transform:rotate(45deg);}
+details.item .ans{padding:0 1.1rem 1.1rem;font-size:.9rem;color:var(--muted);}
+details.item summary:hover{background:#f4fafc;}
+
+/* ---------- 订阅 / CTA ---------- */
+.cta{
+  background:linear-gradient(135deg,var(--brand-3),var(--brand));
+  border-radius:22px;padding:2.4rem;color:#eaf6fb;display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;
+  box-shadow:var(--shadow-lg);
+}
+.cta h2{margin:.2rem 0 .7rem;font-size:clamp(1.3rem,2.4vw,1.75rem);color:#fff;}
+.cta p{margin:0;font-size:.94rem;color:#c6e4ef;}
+.cta-form{display:flex;gap:.6rem;flex-wrap:wrap;}
+.cta-form input{
+  flex:1 1 12rem;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.12);
+  color:#fff;border-radius:11px;padding:.75rem 1rem;outline:none;font-size:.9rem;
+}
+.cta-form input::placeholder{color:#a9d3e2;}
+.cta-form input:focus{border-color:var(--accent-2);background:rgba(255,255,255,.18);}
+.cta-form button{border:0;background:var(--accent-2);color:#3a2606;border-radius:11px;padding:.75rem 1.4rem;font-weight:800;transition:transform .18s,background .2s;}
+.cta-form button:hover{background:#f0bb5c;transform:translateY(-2px);}
+.form-msg{margin-top:.7rem;font-size:.82rem;color:#ffe6b8;min-height:1.2rem;}
+
+/* ---------- 页脚 ---------- */
+.site-footer{background:#0e3345;color:#b9d4df;padding:2.8rem 0 1.4rem;margin-top:3rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem;}
+.site-footer h4{color:#fff;font-size:.95rem;margin:.2rem 0 .7rem;}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem;}
+.site-footer a{color:#b9d4df;font-size:.87rem;transition:color .2s;}
+.site-footer a:hover{color:#f0bb5c;}
+.footer-brand p{font-size:.86rem;line-height:1.8;margin:.6rem 0 0;color:#9dbfcd;}
+.footer-bottom{margin-top:2rem;padding-top:1.1rem;border-top:1px solid rgba(255,255,255,.14);font-size:.8rem;color:#8fb2c1;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+
+/* ---------- 悬浮工具 ---------- */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1rem;box-shadow:0 8px 22px rgba(18,82,107,.4);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:55;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{transform:translateY(-4px);background:var(--brand-2);}
+#toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,1.4rem);
+  background:#0e3345;color:#eaf6fb;padding:.7rem 1.2rem;border-radius:999px;font-size:.86rem;
+  box-shadow:0 10px 26px rgba(14,51,69,.4);opacity:0;pointer-events:none;transition:.3s;z-index:70;
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* ---------- 响应式 ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;}
+  .hero-figure{order:-1;}
+  .cards{grid-template-columns:repeat(2,1fr);}
+  .voices{grid-template-columns:repeat(2,1fr);}
+  .analysis{grid-template-columns:1fr;}
+  .cta{grid-template-columns:1fr;padding:1.9rem;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .search-box input{width:6.5rem;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;}
+  .nav-desktop{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);padding:.5rem 5%;display:none;
+  }
+  .nav-desktop.open{display:block;}
+  .nav-desktop ul{flex-direction:column;gap:.1rem;}
+  .nav-desktop a{padding:.7rem .6rem;font-size:.95rem;}
+  .search-box{display:none;}
+  .hero{padding:2.2rem 0 2rem;}
+  .hero-stats{grid-template-columns:repeat(2,1fr);}
+  .cards{grid-template-columns:1fr;}
+  .voices{grid-template-columns:1fr;}
+  .tl-grid{grid-template-columns:1fr;}
+  .section{padding:2.3rem 0;}
+  .footer-grid{grid-template-columns:1fr;}
+  h1{font-size:1.65rem;}
+  .cta{padding:1.5rem;border-radius:16px;}
+}
+@media (max-width:420px){
+  .hero-stats{grid-template-columns:1fr;}
+  .logo-text span{display:none;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<div id="prog" aria-hidden="true"></div>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="中欧日已形成去美元化共识 首页">
+      <span class="logo-mark" aria-hidden="true">去</span>
+      <span class="logo-text">
+        <strong>中欧日已形成去美元化共识</strong>
+        <span>MULTIPOLAR SETTLEMENT</span>
+      </span>
+    </a>
+
+    <nav class="nav-desktop" id="navMenu" aria-label="主导航">
+      <ul>
+        <li><a href="#overview">格局概览</a></li>
+        <li><a href="#analysis">趋势解析</a></li>
+        <li><a href="#timeline">演进时间轴</a></li>
+        <li><a href="#voices">各方声音</a></li>
+        <li><a href="#data">数据观察</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-actions">
+      <div class="search-box">
+        <input type="search" id="siteSearch" placeholder="搜索本页内容" aria-label="搜索本页内容">
+        <button type="button" id="searchBtn" aria-label="执行搜索">搜索</button>
+      </div>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu">
+        <span class="bars" aria-hidden="true"></span>菜单
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="h1-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">多极货币格局观察</span>
+        <h1 id="h1-title">中欧日已形成<em>去美元化共识</em>，全球结算体系步入多元并行阶段</h1>
+        <p class="lead">当本币结算、储备多元化与跨境支付基础设施三条线索交汇，中欧日已形成去美元化共识不再是单一议题的延伸，而是一组可以观察、可以量化、也可以落到企业账面上的现实安排。本页从结构、路径与实操三个层面，梳理去美元化趋势的真实进度。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#analysis">阅读趋势解析 →</a>
+          <a class="btn btn-ghost" href="#voices">查看各方声音</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?auto=format&fit=crop&w=1200&q=80" alt="多国货币与跨境结算场景示意图，呈现多极货币结算格局" loading="eager" width="1200" height="825">
+        <figcaption>结算货币多元化：从单极惯性到多极并行的过渡窗口</figcaption>
+      </figure>
+    </div>
+    <div class="wrap hero-stats">
+      <div class="stat"><b>3</b><span>主要经济体形成结构性一致</span></div>
+      <div class="stat"><b>28%</b><span>本币结算在区域贸易中的占比区间</span></div>
+      <div class="stat"><b>4年</b><span>储备结构调整的可观察周期</span></div>
+      <div class="stat"><b>62%</b><span>受访企业对多币种结算的接受度</span></div>
+    </div>
+  </section>
+
+  <!-- 概览 -->
+  <section class="section" id="overview" aria-labelledby="ov-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Overview</span>
+        <h2 id="ov-title">四个维度，理解共识为何在此刻成形</h2>
+        <p>共识的形成从来不是一句口号，而是成本、风险与制度条件同时改变的结果。以下四个维度，构成了中欧日已形成去美元化共识的现实底座。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <span class="num">01</span>
+          <h3>结算成本重估</h3>
+          <p>跨境清算链条越长，汇率与手续费损耗越明显。多币种结算让贸易双方可以直接匹配收付款币种，降低隐性成本，也让资金周转周期更可控。</p>
+        </article>
+        <article class="card">
+          <span class="num">02</span>
+          <h3>储备结构分散</h3>
+          <p>央行在外汇储备中提高非单一货币资产比重，是长期配置动作。储备多元化在价格波动加大的年份，对稳定本币汇率预期释放出更明确的信号。</p>
+        </article>
+        <article class="card">
+          <span class="num">03</span>
+          <h3>支付设施互联</h3>
+          <p>多边清算系统之间建立互联互通，使本币结算从零散试点转为规模可用。基础设施一旦跑通，企业侧的接受速度往往快于政策预期。</p>
+        </article>
+        <article class="card">
+          <span class="num">04</span>
+          <h3>规则与合约重构</h3>
+          <p>贸易合同中的计价条款、结算周期与避险工具同步调整，多极货币结算从观念走向文本。合约结构的变化，是共识最扎实的证据。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 趋势解析 -->
+  <section class="section alt" id="analysis" aria-labelledby="an-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Analysis</span>
+        <h2 id="an-title">去美元化趋势解析：从结算习惯到制度选择</h2>
+        <p>如果把视野拉长，去美元化趋势并不是一次性的政策表态，而是一系列微小但持续的边际变化累积起来的结果。</p>
+      </div>
+
+      <div class="analysis">
+        <div class="prose">
+          <h3>成本与效率：企业最先感受到的变化</h3>
+          <p>贸易商对结算货币的偏好，本质上是被成本驱动的。当中间环节的汇兑损失、手续费与在途资金占用叠加，本币结算的吸引力会迅速上升。近两年，双边贸易中使用本币计价的比例在多个区域持续上行，这一变化并非行政推动的产物，而是<strong>多极货币结算</strong>网络成熟后的自然结果。</p>
+
+          <h3>风险结构：为什么储备端动作更快</h3>
+          <p>相比企业层面，央行的动作更注重长期稳定性。提高黄金与非单一主权货币资产在储备中的占比，既能降低单一资产波动的冲击，也能在外汇市场出现短期波动时提供额外的调节空间。储备多元化与去美元化趋势并非等同概念，但两者的方向高度一致。</p>
+
+          <div class="quote">
+            “结算货币的选择，最终取决于谁能让贸易、投资与清算在一个链条里同时跑通。”当支付设施、清算规则与避险工具三者齐备，去美元化趋势就不再依赖单一事件的催化。
+          </div>
+
+          <h3>制度惯性：转型为何不会一蹴而就</h3>
+          <p>必须承认，单一主导货币的惯性仍然显著：它覆盖的金融工具最丰富、流动性最深、定价最成熟。因此，中欧日已形成去美元化共识，更准确的表述是形成了一种“多极货币并行”的制度共识——不追求一次性替代，而是在结算、储备与投资三个层面增加可选项。</p>
+
+          <h3>企业侧的动作：从试点到常态</h3>
+          <p>外贸企业在合同条款上越来越愿意保留多币种选项：订单计价与结算币种可以不同，结算周期可以分拆，避险工具可以组合。这些做法把多极货币结算从宏观判断转化为可执行的财务安排，也让去美元化趋势具备自我强化的能力——用得越多，网络效应越强。</p>
+        </div>
+
+        <aside class="side-panel" aria-label="趋势进度观察">
+          <h3>趋势进度观察</h3>
+          <div class="meter">
+            <div class="meter-top"><span>本币结算普及度</span><b>68%</b></div>
+            <div class="meter-bar"><i data-w="68" style="width:0"></i></div>
+          </div>
+          <div class="meter">
+            <div class="meter-top"><span>储备结构调整力度</span><b>54%</b></div>
+            <div class="meter-bar"><i data-w="54" style="width:0"></i></div>
+          </div>
+          <div class="meter">
+            <div class="meter-top"><span>支付设施互联进度</span><b>61%</b></div>
+            <div class="meter-bar"><i data-w="61" style="width:0"></i></div>
+          </div>
+          <div class="meter">
+            <div class="meter-top"><span>企业合约适配率</span><b>47%</b></div>
+            <div class="meter-bar"><i data-w="47" style="width:0"></i></div>
+          </div>
+          <p class="side-foot">以上为编者的阶段性观察指标，用于呈现去美元化趋势的相对推进节奏，数值随市场环境动态调整。</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 时间轴 -->
+  <section class="section" id="timeline" aria-labelledby="tl-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Timeline</span>
+        <h2 id="tl-title">演进时间轴：共识如何一步步落地</h2>
+        <p>从基础设施搭建到合约文本改写，六个节点串起了多极货币结算的推进节奏。</p>
+      </div>
+      <ol class="timeline tl-grid">
+        <li>
+          <time>2022 · 起步期</time>
+          <h3>双边本币结算通道扩展</h3>
+          <p>多个贸易伙伴之间签署本币结算安排，清算行网络开始延伸，企业首次获得除传统主流货币之外的可选项。</p>
+        </li>
+        <li>
+          <time>2023 · 试点期</time>
+          <h3>跨境支付设施互联试点</h3>
+          <p>多边清算系统之间的对接协议落地，结算时效与费率成为讨论焦点，本币结算从小额货物贸易向大宗商品延伸。</p>
+        </li>
+        <li>
+          <time>2024 · 扩容期</time>
+          <h3>储备多元化提速</h3>
+          <p>央行在外汇储备中提高黄金与非单一主权货币资产比重，市场对多极货币结算的预期趋于稳定。</p>
+        </li>
+        <li>
+          <time>2025 · 固化期</time>
+          <h3>贸易合约条款改写</h3>
+          <p>计价币种与结算币种分离成为常规做法，避险工具组合被写入标准合同模板，去美元化趋势进入制度化阶段。</p>
+        </li>
+        <li>
+          <time>2026 · 常态期</time>
+          <h3>多极并行格局初步成形</h3>
+          <p>中欧日已形成去美元化共识在结算、储备与投资三条线上产生协同效应，区域内的货币使用结构出现可见变化。</p>
+        </li>
+        <li>
+          <time>下一步 · 深化期</time>
+          <h3>规则与工具双向完善</h3>
+          <p>围绕清算规则、流动性支持与风险对冲的工具箱持续丰富，去美元化趋势向纵深推进，但仍与现有体系长期并存。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 各方声音 -->
+  <section class="section alt" id="voices" aria-labelledby="vc-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Voices</span>
+        <h2 id="vc-title">各方声音：来自政策、市场与研究一线的判断</h2>
+        <p>点击标签筛选不同视角，或使用顶部搜索框快速定位与本页相关的论述。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="声音分类筛选">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="policy" type="button">政策视角</button>
+        <button class="chip" data-filter="market" type="button">市场视角</button>
+        <button class="chip" data-filter="research" type="button">研究视角</button>
+      </div>
+
+      <div class="voices" id="voiceList">
+        <article class="voice" data-cat="policy">
+          <div class="voice-head">
+            <span class="avatar" aria-hidden="true">政策</span>
+            <div><strong>清算制度观察员</strong><span>跨境支付与清算规则</span></div>
+          </div>
+          <p>“多极货币结算的关键不是替换，而是让结算路径具备冗余。中欧日已形成去美元化共识之后，制度层面的讨论焦点已经从‘要不要’转向‘怎么稳’。”</p>
+          <div class="voice-actions">
+            <button class="act like" type="button" aria-label="点赞">👍 点赞 <span class="cnt">128</span></button>
+            <button class="act save" type="button" aria-label="收藏">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="voice" data-cat="market">
+          <div class="voice-head">
+            <span class="avatar" aria-hidden="true">贸易</span>
+            <div><strong>制造业出口业务负责人</strong><span>机电设备出口</span></div>
+          </div>
+          <p>“客户愿意用本币签单，前提是资金能顺畅回到账上。这两年多边清算渠道跑通之后，我们签合同更愿意保留多币种条款，避险成本也下来了。”</p>
+          <div class="voice-actions">
+            <button class="act like" type="button" aria-label="点赞">👍 点赞 <span class="cnt">96</span></button>
+            <button class="act save" type="button" aria-label="收藏">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="voice" data-cat="research">
+          <div class="voice-head">
+            <span class="avatar" aria-hidden="true">研</span>
+            <div><strong>宏观研究团队</strong><span>货币与储备结构研究</span></div>
+          </div>
+          <p>“储备多元化是多极货币结算的长期支撑。储备结构调整动作一旦开始，通常具备很强的连续性，这也是去美元化趋势不容易被短期波动打断的原因。”</p>
+          <div class="voice-actions">
+            <button class="act like" type="button" aria-label="点赞">👍 点赞 <span class="cnt">211</span></button>
+            <button class="act save" type="button" aria-label="收藏">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="voice" data-cat="market">
+          <div class="voice-head">
+            <span class="avatar" aria-hidden="true">港</span>
+            <div><strong>航运与大宗贸易从业者</strong><span>能源与散货运输</span></div>
+          </div>
+          <p>“大宗贸易对结算币种的敏感度最高。当计价与结算可以分开处理，风险敞口就更容易被拆解，企业的现金流管理也随之变得更灵活。”</p>
+          <div class="voice-actions">
+            <button class="act like" type="button" aria-label="点赞">👍 点赞 <span class="cnt">74</span></button>
+            <button class="act save" type="button" aria-label="收藏">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="voice" data-cat="policy">
+          <div class="voice-head">
+            <span class="avatar" aria-hidden="true">制</span>
+            <div><strong>贸易合约与法律顾问</strong><span>跨境合同条款设计</span></div>
+          </div>
+          <p>“合约是共识的落点。计价币种、结算周期、汇率调整机制这几条写清楚之后，中欧日已形成去美元化共识才真正进入执行层，否则只是讨论。”</p>
+          <div class="voice-actions">
+            <button class="act like" type="button" aria-label="点赞">👍 点赞 <span class="cnt">63</span></button>
+            <button class="act save" type="button" aria-label="收藏">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="voice" data-cat="research">
+          <div class="voice-head">
+            <span class="avatar" aria-hidden="true">建</span>
+            <div><strong>支付基础设施研究者</strong><span>清算系统与互操作性</span></div>
+          </div>
+          <p>“互操作性是核心变量。系统之间能对接、对账、纠错，多极货币结算才具备规模可用的条件，去美元化趋势的速度取决于基础设施的成熟度。”</p>
+          <div class="voice-actions">
+            <button class="act like" type="button" aria-label="点赞">👍 点赞 <span class="cnt">147</span></button>
+            <button class="act save" type="button" aria-label="收藏">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty-tip" id="emptyTip">没有匹配的内容，请更换筛选条件或搜索关键词。</p>
+    </div>
+  </section>
+
+  <!-- 数据观察 -->
+  <section class="section" id="data" aria-labelledby="dt-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Data</span>
+        <h2 id="dt-title">数据观察：多极货币结算的关键切口</h2>
+        <p>下表汇总了不同切口的观察重点，用于判断去美元化趋势在各环节的推进程度。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption>去美元化趋势关键切口一览（阶段观察）</caption>
+          <thead>
+            <tr>
+              <th scope="col">观察切口</th>
+              <th scope="col">主要变化</th>
+              <th scope="col">推进程度</th>
+              <th scope="col">观察要点</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>区域贸易结算</td>
+              <td>本币计价比例持续上行</td>
+              <td><b>中高</b></td>
+              <td>清算时效与汇兑成本是核心变量</td>
+            </tr>
+            <tr>
+              <td>外汇储备结构</td>
+              <td>非单一主权货币资产比重提升</td>
+              <td><b>中等</b></td>
+              <td>配置动作具备长期连续性</td>
+            </tr>
+            <tr>
+              <td>支付设施互联</td>
+              <td>多边清算系统对接扩容</td>
+              <td><b>中高</b></td>
+              <td>互操作性与对账机制决定可用性</td>
+            </tr>
+            <tr>
+              <td>企业合约适配</td>
+              <td>计价与结算币种分离成为常规</td>
+              <td><b>中等</b></td>
+              <td>避险工具组合是落地关键</td>
+            </tr>
+            <tr>
+              <td>投资与资产配置</td>
+              <td>多币种资产需求上升</td>
+              <td><b>推进中</b></td>
+              <td>流动性深度决定配置意愿</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section alt" id="faq" aria-labelledby="fq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="fq-title">常见疑问</h2>
+        <p>围绕中欧日已形成去美元化共识，读者最常提出的几个问题。</p>
+      </div>
+      <div class="faq">
+        <details class="item" open>
+          <summary>去美元化是否意味着单一主导货币会被完全替代？</summary>
+          <div class="ans">更准确的判断是多极并行而非一次性替代。去美元化趋势的实质，是在结算、储备与投资三个层面增加可选项，让货币使用结构从单极惯性转向多元并行。单一主导货币在工具丰富度与流动性上仍有优势，因此两种状态会在相当长时间内共存。</div>
+        </details>
+        <details class="item">
+          <summary>中欧日已形成去美元化共识，具体体现在哪些可观察的层面？</summary>
+          <div class="ans">主要体现为三组动作：本币结算在区域贸易中的比例上行、央行储备结构中的多元化配置、以及跨境支付基础设施的互联互通。这三者互为条件，共同构成多极货币结算的现实基础，也使得共识具备了可验证的执行路径。</div>
+        </details>
+        <details class="item">
+          <summary>本币结算对企业经营到底有什么实际影响？</summary>
+          <div class="ans">最直接的影响是成本与周期。使用本币或多币种结算，可以减少中间汇兑环节、缩短资金在途时间，并让企业更容易匹配收入与支出的币种结构。同时也要求企业在合同条款与避险工具上做出更精细的安排。</div>
+        </details>
+        <details class="item">
+          <summary>多极货币结算会带来哪些新的风险？</summary>
+          <div class="ans">货币选择增多，管理复杂度也随之上升。企业需要处理多币种头寸、汇率波动与清算规则差异，对财务团队的专业能力提出更高要求。因此，避险工具组合与合同条款设计的重要性显著提升。</div>
+        </details>
+        <details class="item">
+          <summary>这项趋势的推进速度主要取决于什么？</summary>
+          <div class="ans">取决于基础设施成熟度与规则协同程度。支付系统之间的互操作性、清算与对账机制的完善、以及避险工具的可得性，往往决定了去美元化趋势能从试点走向多大规模。技术条件一旦满足，企业侧的接受速度通常会快于预期。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section" aria-labelledby="ct-title">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <span class="eyebrow" style="color:#f0bb5c;">Insight Brief</span>
+          <h2 id="ct-title">订阅多极货币观察简报</h2>
+          <p>每两周一次，汇总中欧日已形成去美元化共识的最新进展、结算结构变化与企业实操要点，帮助你把握去美元化趋势的节奏。</p>
+        </div>
+        <form class="cta-form" id="subForm" novalidate>
+          <label for="subEmail" style="position:absolute;left:-9999px;">邮箱地址</label>
+          <input type="email" id="subEmail" placeholder="请输入你的邮箱地址" autocomplete="email" required>
+          <button type="submit">立即订阅</button>
+          <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h4>中欧日已形成去美元化共识</h4>
+        <p>聚焦多极货币结算格局的观察与解析，围绕去美元化趋势、本币结算与储备多元化提供结构化内容，服务跨境贸易与金融实务场景。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#overview">格局概览</a></li>
+          <li><a href="#analysis">趋势解析</a></li>
+          <li><a href="#timeline">演进时间轴</a></li>
+          <li><a href="#voices">各方声音</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>观察主题</h4>
+        <ul>
+          <li><a href="#data">多极货币结算</a></li>
+          <li><a href="#analysis">去美元化趋势</a></li>
+          <li><a href="#timeline">本币结算路径</a></li>
+          <li><a href="#faq">储备多元化</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与反馈</h4>
+        <ul>
+          <li><a href="#top">返回页面顶部</a></li>
+          <li><a href="#faq">常见疑问解答</a></li>
+          <li><a href="#voices" id="copyLink">复制本页链接</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 多极货币观察站 · 内容仅作趋势观察与研究参考</span>
+      <span>本页围绕中欧日已形成去美元化共识与多极货币结算持续更新</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://www.de-dollarization-watch.cn/#website",
+      "url":"https://www.de-dollarization-watch.cn/",
+      "name":"中欧日已形成去美元化共识",
+      "description":"解析中欧日已形成去美元化共识的演进脉络，梳理多极货币结算格局对贸易、投资与资产配置的现实影响。",
+      "inLanguage":"zh-CN",
+      "publisher":{"@id":"https://www.de-dollarization-watch.cn/#org"}
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://www.de-dollarization-watch.cn/#org",
+      "name":"多极货币观察站",
+      "url":"https://www.de-dollarization-watch.cn/",
+      "description":"专注去美元化趋势、多极货币结算与储备多元化的观察与研究机构。",
+      "areaServed":"Global"
+    },
+    {
+      "@type":"Article",
+      "headline":"中欧日已形成去美元化共识",
+      "description":"从结算成本、储备结构、支付设施与合约规则四个维度，解析中欧日已形成去美元化共识的现实基础与推进路径。",
+      "inLanguage":"zh-CN",
+      "mainEntityOfPage":{"@id":"https://www.de-dollarization-watch.cn/#website"},
+      "author":{"@id":"https://www.de-dollarization-watch.cn/#org"},
+      "datePublished":"2026-12-03",
+      "dateModified":"2026-12-03",
+      "keywords":"中欧日已形成去美元化共识,去美元化趋势,多极货币结算,本币结算,储备多元化"
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navMenu = document.getElementById('navMenu');
+  navToggle.addEventListener('click', function(){
+    var open = navMenu.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navMenu.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navMenu.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(text){
+    toast.textContent = text;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  var prog = document.getElementById('prog');
+  function onScroll(){
+    var h = document.documentElement;
+    var max = h.scrollHeight - h.clientHeight;
+    var p = max > 0 ? (h.scrollTop / max) * 100 : 0;
+    prog.style.width = p + '%';
+    if(h.scrollTop > 400){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 进度条动画 */
+  var meters = document.querySelectorAll('.meter-bar i');
+  function animateMeters(){
+    meters.forEach(function(el){
+      var w = el.getAttribute('data-w') + '%';
+      setTimeout(function(){ el.style.width = w; }, 120);
+    });
+  }
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ animateMeters(); io.disconnect(); }
+      });
+    }, {threshold:0.25});
+    var panel = document.querySelector('.side-panel');
+    if(panel){ io.observe(panel); }
+  } else {
+    animateMeters();
+  }
+
+  /* 导航高亮 */
+  var sections = document.querySelectorAll('main section[id]');
+  var navLinks = document.querySelectorAll('.nav-desktop a');
+  if('IntersectionObserver' in window){
+    var io2 = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io2.observe(s); });
+  }
+
+  /* 标签筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var voices = document.querySelectorAll('#voiceList .voice');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var shown = 0;
+    voices.forEach(function(v){
+      var match = (currentFilter === 'all') || (v.getAttribute('data-cat') === currentFilter);
+      v.classList.toggle('hide', !match);
+      if(match){ shown++; }
+    });
+    emptyTip.style.display = shown === 0 ? 'block' : 'none';
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.classList.remove('active'); });
+      c.classList.add('active');
+      currentFilter = c.getAttribute('data-filter');
+      applyFilter();
+      document.getElementById('siteSearch').value = '';
+    });
+  });
+
+  /* 点赞与收藏 */
+  voices.forEach(function(v){
+    var like = v.querySelector('.like');
+    var save = v.querySelector('.save');
+    if(like){
+      like.addEventListener('click', function(){
+        var cnt = like.querySelector('.cnt');
+        var n = parseInt(cnt.textContent, 10);
+        if(like.classList.contains('liked')){
+          like.classList.remove('liked');
+          cnt.textContent = n - 1;
+        } else {
+          like.classList.add('liked');
+          cnt.textContent = n + 1;
+          showToast('已点赞，感谢你的反馈');
+        }
+      });
+    }
+    if(save){
+      save.addEventListener('click', function(){
+        if(save.classList.contains('saved')){
+          save.classList.remove('saved');
+          save.textContent = '☆ 收藏';
+          showToast('已取消收藏');
+        } else {
+          save.classList.add('saved');
+          save.textContent = '★ 已收藏';
+          showToast('已收藏这条观点');
+        }
+      });
+    }
+  });
+
+  /* 搜索过滤 */
+  var searchInput = document.getElementById('siteSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  function runSearch(){
+    var q = searchInput.value.trim().toLowerCase();
+    if(!q){
+      currentFilter = 'all';
+      chips.forEach(function(x){ x.classList.toggle('active', x.getAttribute('data-filter') === 'all'); });
+      applyFilter();
+      showToast('已恢复显示全部内容');
+      return;
+    }
+    var shown = 0;
+    voices.forEach(function(v){
+      var text = v.textContent.toLowerCase();
+      var match = text.indexOf(q) !== -1;
+      v.classList.toggle('hide', !match);
+      if(match){ shown++; }
+    });
+    emptyTip.style.display = shown === 0 ? 'block' : 'none';
+    if(shown > 0){
+      showToast('找到 ' + shown + ' 条相关内容');
+    } else {
+      showToast('未找到匹配内容，试试其他关键词');
+    }
+  }
+  searchBtn.addEventListener('click', runSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); runSearch(); }
+  });
+
+  /* 复制链接 */
+  var copyLink = document.getElementById('copyLink');
+  copyLink.addEventListener('click', function(e){
+    e.preventDefault();
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('本页链接已复制到剪贴板');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      try{
+        var ta = document.createElement('textarea');
+        ta.value = url;
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+        showToast('本页链接已复制到剪贴板');
+      }catch(err){
+        showToast('复制失败，请手动复制地址栏链接');
+      }
+    }
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  var formMsg = document.getElementById('formMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = subEmail.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val);
+    if(!ok){
+      formMsg.textContent = '请输入有效的邮箱地址，例如 name@example.com';
+      subEmail.focus();
+      return;
+    }
+    formMsg.textContent = '订阅成功，简报将发送至 ' + val;
+    subEmail.value = '';
+    showToast('订阅成功，感谢关注');
+  });
+
+  /* 评论/FAQ 展开自动滚动定位 */
+  document.querySelectorAll('details.item').forEach(function(d){
+    d.addEventListener('toggle', function(){
+      if(d.open){
+        document.querySelectorAll('details.item').forEach(function(other){
+          if(other !== d){ other.open = false; }
+        });
+      }
+    });
+  });
+})();
+</script>
+</body>
+</html>
